@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo 04: ScienceDirect Clinical Biochemistry Style — ATLM-EDU.ID</title>
+  <style>
+    /* ATLM-EDU.ID Minimalist Switcher Bar */
+    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 20px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
+    .atlm-bar-inner { max-width:1180px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+    .atlm-bar-left, .atlm-bar-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+    .atlm-brand { font-weight:800; color:#023A15; text-decoration:none; margin-right:6px; font-size:13.5px; }
+    .atlm-select { height:34px; padding:0 12px; border:1px solid #d1d5db; border-radius:6px; background:#f9fafb; color:#111827; font-size:12.5px; font-weight:600; cursor:pointer; }
+    .atlm-btn { display:inline-block; padding:6px 13px; font-size:12px; font-weight:700; text-decoration:none; border:1px solid #d1d5db; border-radius:6px; color:#111827; background:#ffffff; }
+    .atlm-btn.primary { background:#023A15; border-color:#023A15; color:#ffffff; }
+
+    /* 04. ScienceDirect / Elsevier Style */
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; background:#ffffff; color:#1f2937; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:14px; line-height:1.6; }
+    a { color:#007398; text-decoration:none; }
+    .sd-top { background:#fff; border-bottom:1px solid #e5e7eb; padding:10px 20px; }
+    .sd-top-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; font-size:13px; }
+    .sd-banner { background:#a3c639; color:#1f2937; padding:26px 20px; }
+    .sd-banner-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
+    .sd-jleft { display:flex; align-items:center; gap:18px; }
+    .sd-cover { width:84px; height:112px; background:#143601; color:#fff; padding:10px; font-size:10px; font-weight:800; border:2px solid #fff; display:flex; flex-direction:column; justify-content:space-between; }
+    .sd-metrics { display:flex; gap:26px; }
+    .sd-metrics div b { font-size:22px; display:block; }
+    .sd-subbar { background:#fff; border-bottom:1px solid #e5e7eb; padding:10px 20px; }
+    .sd-subbar-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .sd-tabs { display:flex; gap:18px; font-size:13.5px; font-weight:600; }
+    .sd-actions { display:flex; gap:8px; align-items:center; }
+    .sd-actions input { height:32px; padding:0 10px; border:1px solid #d1d5db; }
+    .sd-actions .btn { padding:6px 12px; border:1px solid #007398; font-size:12.5px; font-weight:700; color:#007398; }
+    .wrap { max-width:1160px; margin:28px auto 44px; padding:0 20px; }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:28px; }
+    .sd-card { background:#f9fafb; border:1px solid #e5e7eb; padding:22px; }
+    .sd-speed { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; padding:20px 0; border-top:1px solid #e5e7eb; border-bottom:1px solid #e5e7eb; margin-bottom:28px; }
+    .sd-speed b { font-size:22px; display:block; color:#111; }
+    .sd-eic { background:#a3c639; padding:24px 20px; margin-bottom:32px; }
+    .sd-eic-in { max-width:1160px; margin:0 auto; }
+    .art-tabs { display:flex; gap:20px; border-bottom:1px solid #d1d5db; margin-bottom:20px; font-size:13.5px; font-weight:700; }
+    .art-tabs span { padding-bottom:10px; }
+    .art-tabs span.active { border-bottom:3px solid #007398; color:#111; }
+    /* 4-Column Article Grid */
+    .art-grid4 { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+    .art-cell { border-top:1px solid #e5e7eb; padding-top:12px; }
+    .art-cell small { color:#6b7280; display:block; margin-bottom:4px; }
+    .art-cell h4 { margin:0 0 8px; font-size:14px; color:#111; line-height:1.4; }
+    .ftr { background:#f3f4f6; border-top:1px solid #e5e7eb; padding:32px 20px; font-size:12.5px; color:#4b5563; }
+    .ftr-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; }
+    @media (max-width:960px) { .about-grid, .sd-speed, .art-grid4 { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="atlm-bar">
+    <div class="atlm-bar-inner">
+      <div class="atlm-bar-left">
+        <a href="../index.html" class="atlm-brand">ATLM-EDU.ID &middot; OJS Themes</a>
+        <select class="atlm-select" onchange="location.href=this.value">
+          <option value="01-joimedlabs.html">01. JoIMedLabS / AIPTLMI Style (Hero + Stats)</option>
+          <option value="02-mdpi.html">02. MDPI Style (3-Kolom + Volume Browser)</option>
+          <option value="03-nature.html">03. Nature Medicine Style (Editorial Magazine)</option>
+          <option value="04-sciencedirect.html" selected>04. ScienceDirect / Elsevier Style (Cover + Tabs)</option>
+          <option value="05-plos.html">05. PLOS ONE Style (Modern Open-Science Grid)</option>
+        </select>
+      </div>
+      <div class="atlm-bar-right">
+        <a href="../css/04-sciencedirect.css" download class="atlm-btn">Download CSS</a>
+        <a href="https://www.atlm-edu.id/p/kontak.html" target="_blank" rel="noopener" class="atlm-btn primary">Pesan Jasa Custom OJS</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sd-top"><div class="sd-top-in"><strong style="color:#e9711c;">ScienceDirect &middot; OJS 3</strong><span>Journals &amp; Books &middot; Help &middot; Sign in</span></div></div>
+  <div class="sd-banner"><div class="sd-banner-in"><div class="sd-jleft"><div class="sd-cover"><span>CLINICAL<br>BIOCHEM</span><span>Vol. 132</span></div><div><h1 style="margin:0;font-size:26px;">Clinical Biochemistry</h1><span style="font-size:13px;">Supports open access</span></div></div><div class="sd-metrics"><div><b>4.3</b><span>CiteScore</span></div><div><b>2.3</b><span>Impact Factor</span></div></div></div></div>
+  <div class="sd-subbar"><div class="sd-subbar-in"><div class="sd-tabs"><a href="#iss">Articles &amp; issues</a><a href="#ab">About</a><a href="#pub">Publish</a></div><div class="sd-actions"><input type="text" placeholder="Search in this journal" /><a href="#sub" class="btn">Submit your article</a><a href="#guide" class="btn">Guide for authors</a></div></div></div>
+
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="sd-card"><h3 style="margin-top:0;">About the journal</h3><p style="font-size:13.5px;color:#4b5563;">Publishes articles relating to clinical chemistry, molecular biology, therapeutic drug monitoring, and laboratory medicine.</p><a href="#aims">View full aims &amp; scope &rarr;</a></div>
+      <div class="sd-card"><h3 style="margin-top:0;">Article publishing options</h3><p style="font-size:13.5px;color:#4b5563;"><strong>Open Access:</strong> CC BY 4.0 license, immediate free global access.<br><strong>Subscription:</strong> No publication fee charged to authors.</p></div>
+    </div>
+    <div class="sd-speed"><div><b>4 days</b><span>Submission to first decision</span></div><div><b>32 days</b><span>Review time</span></div><div><b>92 days</b><span>Submission to acceptance</span></div><div><b>3 days</b><span>Acceptance to online</span></div></div>
+  </div>
+
+  <div class="sd-eic"><div class="sd-eic-in"><div style="font-size:12px;font-weight:700;">Editor-in-Chief</div><h3 style="margin:4px 0 0;">Prof. Loralie Langman &mdash; Clinical Laboratory Medicine</h3></div></div>
+
+  <div class="wrap">
+    <h2 style="margin:0 0 14px;">Articles</h2>
+    <div class="art-tabs"><span class="active">Latest published</span><span>Articles in press</span><span>Top cited</span><span>Most downloaded</span></div>
+    <div class="art-grid4">
+      <div class="art-cell"><small>Review article &bull; Open access</small><h4>From global standards to local practice: metrological traceability in lab medicine</h4><small>January 2027</small></div>
+      <div class="art-cell"><small>Research article &bull; Open access</small><h4>Osteocalcin in type 2 diabetes-associated sarcopenia biomarker potential</h4><small>January 2027</small></div>
+      <div class="art-cell"><small>Research article &bull; Abstract only</small><h4>Dynamic two-tower neural network library for pheochromocytoma diagnosis</h4><small>January 2027</small></div>
+      <div class="art-cell"><small>Research article &bull; Open access</small><h4>Transition from 2009 to 2021 CKD-EPI eGFR equations in Malaysian cohorts</h4><small>January 2027</small></div>
+    </div>
+  </div>
+
+  <footer class="ftr"><div class="ftr-in"><span>&copy; 2026 ScienceDirect-Style OJS 3</span><span>Theme by <a href="https://www.atlm-edu.id/" style="font-weight:700;">ATLM-EDU.ID</a></span></div></footer>
+</body>
+</html>

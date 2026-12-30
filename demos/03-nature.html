@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo 03: Nature Medicine Editorial Style — ATLM-EDU.ID</title>
+  <style>
+    /* ATLM-EDU.ID Minimalist Switcher Bar */
+    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 20px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
+    .atlm-bar-inner { max-width:1160px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+    .atlm-bar-left, .atlm-bar-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+    .atlm-brand { font-weight:800; color:#023A15; text-decoration:none; margin-right:6px; font-size:13.5px; }
+    .atlm-select { height:34px; padding:0 12px; border:1px solid #d1d5db; border-radius:6px; background:#f9fafb; color:#111827; font-size:12.5px; font-weight:600; cursor:pointer; }
+    .atlm-btn { display:inline-block; padding:6px 13px; font-size:12px; font-weight:700; text-decoration:none; border:1px solid #d1d5db; border-radius:6px; color:#111827; background:#ffffff; }
+    .atlm-btn.primary { background:#023A15; border-color:#023A15; color:#ffffff; }
+
+    /* 03. Nature Medicine Editorial Magazine Style */
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; background:#ffffff; color:#222222; font-family:'Georgia','Times New Roman',serif; font-size:15px; line-height:1.65; }
+    a { color:#006699; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .nat-head { border-bottom:1px solid #e5e5e5; background:#ffffff; }
+    .nat-head-in { max-width:1160px; margin:0 auto; padding:16px 20px 10px; }
+    .nat-brand { font-size:28px; font-weight:700; color:#111; letter-spacing:-0.5px; margin-bottom:10px; display:block; }
+    .nat-brand span { font-weight:400; color:#666; }
+    .nat-nav { display:flex; gap:20px; flex-wrap:wrap; border-top:1px solid #eee; padding-top:10px; font-family:sans-serif; font-size:13px; font-weight:700; }
+    .nat-nav a { color:#333; }
+    .wrap { max-width:1160px; margin:0 auto; padding:24px 20px 50px; }
+    /* Editorial Split Hero */
+    .nat-hero { display:grid; grid-template-columns:360px 1fr; margin-bottom:34px; border:1px solid #e5e5e5; }
+    .nat-hero-cap { background:#111827; color:#ffffff; padding:28px; display:flex; flex-direction:column; justify-content:center; }
+    .nat-hero-cap h1 { margin:0 0 12px; font-size:24px; line-height:1.25; }
+    .nat-hero-cap p { margin:0; font-family:sans-serif; font-size:13px; color:#d1d5db; }
+    .nat-hero-art { background:linear-gradient(135deg,#1e3a8a 0%,#0f766e 50%,#f59e0b 100%); min-height:240px; display:grid; place-items:center; color:#fff; font-family:sans-serif; font-weight:800; font-size:18px; letter-spacing:1px; }
+    .sec-title { font-family:sans-serif; font-size:18px; font-weight:700; border-top:2px solid #111; padding-top:10px; margin:0 0 16px; }
+    /* Featured List with Right Thumbnails */
+    .nat-row { display:grid; grid-template-columns:130px 1fr 120px; gap:18px; padding:16px 0; border-bottom:1px solid #e5e5e5; align-items:start; }
+    .nat-type { font-family:sans-serif; font-size:12px; color:#555; }
+    .nat-row h3 { margin:0 0 6px; font-size:17px; color:#111; }
+    .nat-thumb { width:120px; height:76px; background:#f3f4f6; border:1px solid #e5e7eb; display:grid; place-items:center; font-family:sans-serif; font-size:11px; color:#6b7280; }
+    /* Current Issue Split */
+    .nat-issue { display:grid; grid-template-columns:1fr 260px; gap:30px; margin:34px 0; padding:24px 0; border-top:2px solid #111; border-bottom:1px solid #e5e5e5; }
+    .nat-cover { background:linear-gradient(160deg,#0284c7,#1d4ed8); color:#fff; height:320px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; }
+    .nat-cover-btns { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; font-family:sans-serif; }
+    .nat-cover-btns a { text-align:center; padding:8px; border:1px solid #111; font-size:12px; font-weight:700; color:#111; }
+    .nat-cover-btns a.sub { grid-column:1/-1; background:#006699; border-color:#006699; color:#fff; }
+    .ftr { background:#0f172a; color:#cbd5e1; padding:32px 20px; font-family:sans-serif; font-size:12.5px; }
+    .ftr-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; }
+    @media (max-width:860px) { .nat-hero, .nat-row, .nat-issue { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="atlm-bar">
+    <div class="atlm-bar-inner">
+      <div class="atlm-bar-left">
+        <a href="../index.html" class="atlm-brand">ATLM-EDU.ID &middot; OJS Themes</a>
+        <select class="atlm-select" onchange="location.href=this.value">
+          <option value="01-joimedlabs.html">01. JoIMedLabS / AIPTLMI Style (Hero + Stats)</option>
+          <option value="02-mdpi.html">02. MDPI Style (3-Kolom + Volume Browser)</option>
+          <option value="03-nature.html" selected>03. Nature Medicine Style (Editorial Magazine)</option>
+          <option value="04-sciencedirect.html">04. ScienceDirect / Elsevier Style (Cover + Tabs)</option>
+          <option value="05-plos.html">05. PLOS ONE Style (Modern Open-Science Grid)</option>
+        </select>
+      </div>
+      <div class="atlm-bar-right">
+        <a href="../css/03-nature.css" download class="atlm-btn">Download CSS</a>
+        <a href="https://www.atlm-edu.id/p/kontak.html" target="_blank" rel="noopener" class="atlm-btn primary">Pesan Jasa Custom OJS</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="nat-head"><div class="nat-head-in"><span class="nat-brand">nature<span>medicine</span> &middot; JTLMI</span><nav class="nat-nav"><a href="#explore">Explore content</a><a href="#about">About the journal</a><a href="#publish">Publish with us</a><a href="#subscribe">Subscribe</a></nav></div></header>
+
+  <div class="wrap">
+    <section class="nat-hero">
+      <div class="nat-hero-cap"><h1>Delivering on the promise of molecular diagnostics</h1><p>Inside the December issue: multi-center laboratory validation and Westgard Six Sigma quality control.</p></div>
+      <div class="nat-hero-art">COVER STORY &middot; VOL. 32 NO. 12</div>
+    </section>
+
+    <h2 class="sec-title">Featured &gt;</h2>
+    <div class="nat-row"><div class="nat-type">Article<br>18 Dec 2026</div><div><h3><a href="#a1">Cellular and humoral response in automated hematology flags for blast detection</a></h3><p style="margin:0;color:#444;font-size:13.5px;">A prospective evaluation across 12 clinical laboratories demonstrates improved blast sensitivity.</p></div><div class="nat-thumb">Figure 1</div></div>
+    <div class="nat-row"><div class="nat-type">Article<br>14 Dec 2026</div><div><h3><a href="#a2">Accuracy and clinical utility of point-of-care HbA1c assays in primary health centers</a></h3><p style="margin:0;color:#444;font-size:13.5px;">Comparative precision study using NGSP-certified reference methods.</p></div><div class="nat-thumb">Figure 2</div></div>
+
+    <section class="nat-issue">
+      <div>
+        <h2 style="font-family:sans-serif;font-size:18px;margin:0 0 14px;">Current Issue &gt;</h2>
+        <div style="padding:12px 0;border-bottom:1px solid #eee;"><strong><a href="#i1">Delivering on the promise of rapid PCR diagnostics</a></strong><br><span style="font-family:sans-serif;font-size:12px;color:#555;">Editorial &middot; 17 Dec 2026</span></div>
+        <div style="padding:12px 0;border-bottom:1px solid #eee;"><strong><a href="#i2">Eleven clinical trials that will shape laboratory medicine in 2027</a></strong><br><span style="font-family:sans-serif;font-size:12px;color:#555;">News Feature &middot; 15 Dec 2026</span></div>
+        <div style="padding:12px 0;"><strong><a href="#i3">Universal screening of antimicrobial resistance markers in ICU isolates</a></strong><br><span style="font-family:sans-serif;font-size:12px;color:#555;">Article &middot; 10 Dec 2026</span></div>
+      </div>
+      <div>
+        <div class="nat-cover"><span style="font-size:22px;font-weight:700;">nature<br>medicine</span><span style="font-family:sans-serif;font-size:12px;">Vol. 32 Issue 12<br>December 2026</span></div>
+        <div class="nat-cover-btns"><a href="#c">Contents</a><a href="#s">Submit</a><a href="#sub" class="sub">Subscribe</a></div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="ftr"><div class="ftr-in"><span>&copy; 2026 Nature-Style Editorial OJS 3</span><span>Theme by <a href="https://www.atlm-edu.id/" style="color:#6ee7b7;font-weight:700;">ATLM-EDU.ID</a></span></div></footer>
+</body>
+</html>

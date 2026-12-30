@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo 01: JoIMedLabS / AIPTLMI Style — ATLM-EDU.ID</title>
+  <style>
+    /* ATLM-EDU.ID Minimalist Switcher Bar */
+    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 20px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
+    .atlm-bar-inner { max-width:1240px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+    .atlm-bar-left, .atlm-bar-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+    .atlm-brand { font-weight:800; color:#023A15; text-decoration:none; margin-right:6px; font-size:13.5px; }
+    .atlm-select { height:34px; padding:0 12px; border:1px solid #d1d5db; border-radius:6px; background:#f9fafb; color:#111827; font-size:12.5px; font-weight:600; cursor:pointer; }
+    .atlm-btn { display:inline-block; padding:6px 13px; font-size:12px; font-weight:700; text-decoration:none; border:1px solid #d1d5db; border-radius:6px; color:#111827; background:#ffffff; }
+    .atlm-btn:hover { background:#f3f4f6; }
+    .atlm-btn.primary { background:#023A15; border-color:#023A15; color:#ffffff; }
+    .atlm-btn.primary:hover { background:#03521e; }
+
+    /* 01. JoIMedLabS / AIPTLMI Theme */
+    *, *::before, *::after { box-sizing:border-box; }
+    body { margin:0; background:#f1f5f9; color:#0f172a; font-family:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:14px; line-height:1.6; }
+    a { text-decoration:none; }
+    .util { background:#08182d; color:#cbd5e1; font-size:11.5px; }
+    .util-in { max-width:1220px; margin:0 auto; padding:7px 20px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; align-items:center; }
+    .util-badges { display:flex; gap:14px; flex-wrap:wrap; }
+    .util-act { display:flex; gap:12px; align-items:center; }
+    .util-cta { background:#f59e0b; color:#0f172a; font-weight:800; padding:3px 11px; border-radius:999px; font-size:11px; }
+    .hdr { background:#0c2340; color:#fff; border-bottom:1px solid rgba(255,255,255,0.1); }
+    .hdr-in { max-width:1220px; margin:0 auto; padding:12px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .hdr-title { font-weight:800; font-size:15px; color:#fff; max-width:330px; line-height:1.25; }
+    .nav { display:flex; gap:6px; flex-wrap:wrap; list-style:none; margin:0; padding:0; }
+    .nav a { color:#e2e8f0; font-size:12.5px; font-weight:600; padding:6px 12px; border-radius:999px; display:block; }
+    .nav a:hover, .nav .active a { background:rgba(255,255,255,0.14); color:#fff; }
+    .hero { background:linear-gradient(135deg,#0c2340 0%,#10325a 65%,#0e444a 100%); color:#fff; padding:34px 20px 64px; }
+    .hero-in { max-width:1220px; margin:0 auto; display:grid; grid-template-columns:1.4fr 1fr; gap:28px; align-items:center; }
+    .badge { display:inline-block; background:rgba(245,158,11,0.18); color:#fcd34d; border:1px solid rgba(245,158,11,0.35); font-size:10.5px; font-weight:800; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+    .hero h1 { margin:0 0 12px; font-size:27px; line-height:1.22; }
+    .hero p { margin:0 0 18px; color:#cbd5e1; font-size:13.5px; }
+    .hero-btns { display:flex; gap:10px; flex-wrap:wrap; }
+    .hbtn { padding:9px 18px; border-radius:10px; font-weight:700; font-size:13px; }
+    .hbtn.p { background:#10b981; color:#052e16; }
+    .hbtn.s { background:rgba(255,255,255,0.12); color:#fff; border:1px solid rgba(255,255,255,0.25); }
+    .stats { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .stat { background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.14); border-radius:14px; padding:15px; text-align:center; }
+    .stat b { font-size:24px; display:block; line-height:1.1; }
+    .stat span { font-size:10.5px; color:#94a3b8; text-transform:uppercase; font-weight:700; }
+    .cfp-wrap { max-width:1220px; margin:-32px auto 22px; padding:0 20px; }
+    .cfp { background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:18px 24px; box-shadow:0 12px 28px rgba(15,23,42,0.08); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .cfp-tag { background:#fef3c7; color:#92400e; font-size:10.5px; font-weight:800; padding:2px 9px; border-radius:999px; display:inline-block; margin-bottom:5px; }
+    .idx-wrap { max-width:1220px; margin:0 auto 24px; padding:0 20px; }
+    .idx-t { text-align:center; font-size:11px; font-weight:800; letter-spacing:1px; color:#64748b; text-transform:uppercase; margin-bottom:10px; }
+    .idx-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; }
+    .idx { background:#fff; border:1px solid #e2e8f0; border-radius:10px; padding:10px; text-align:center; font-weight:700; font-size:12.5px; color:#0c2340; }
+    .idx small { display:block; font-size:10px; color:#64748b; font-weight:500; }
+    .main-grid { max-width:1220px; margin:0 auto 38px; padding:0 20px; display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:24px; align-items:start; }
+    .panel { background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:22px; box-shadow:0 4px 16px rgba(15,23,42,0.04); margin-bottom:18px; }
+    .issue-head { display:flex; gap:16px; align-items:center; padding-bottom:16px; margin-bottom:16px; border-bottom:1px solid #e2e8f0; }
+    .cover { width:80px; height:108px; border-radius:10px; background:linear-gradient(155deg,#0c2340,#059669); color:#fff; padding:10px; font-size:10px; font-weight:800; display:flex; flex-direction:column; justify-content:space-between; flex-shrink:0; }
+    .art { border:1px solid #e2e8f0; border-radius:12px; padding:18px; margin-bottom:14px; background:#fff; }
+    .art h3 { margin:0 0 6px; font-size:15.5px; color:#0f172a; }
+    .art .meta { font-size:12.5px; color:#64748b; margin-bottom:8px; }
+    .pills { display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 12px; }
+    .pill { font-size:11px; font-weight:600; padding:3px 9px; border-radius:999px; background:#f1f5f9; color:#334155; border:1px solid #e2e8f0; }
+    .pill.doi { background:#eff6ff; color:#1d4ed8; border-color:#dbeafe; }
+    .pill.cit { background:#fdf2f8; color:#be185d; border-color:#fce7f3; }
+    .pdf-btn { display:inline-block; background:#0c2340; color:#fff; padding:6px 14px; border-radius:8px; font-size:12px; font-weight:700; }
+    .side { display:flex; flex-direction:column; gap:16px; }
+    .sbox { background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:18px; }
+    .sbox.dark { background:linear-gradient(145deg,#0c2340,#163b68); color:#fff; border:0; }
+    .sbox h4 { margin:0 0 12px; font-size:13.5px; padding-bottom:8px; border-bottom:1px solid #e2e8f0; }
+    .sbox.dark h4 { border-bottom-color:rgba(255,255,255,0.16); color:#fff; }
+    .titem { display:flex; justify-content:space-between; align-items:center; padding:8px 10px; border:1px solid #e2e8f0; border-radius:9px; margin-bottom:7px; font-size:12.5px; font-weight:700; background:#f8fafc; color:#0f172a; }
+    .ttag { font-size:10px; background:#dbeafe; color:#1d4ed8; padding:2px 6px; border-radius:5px; }
+    .digits { display:flex; justify-content:center; gap:5px; background:#0c2340; padding:11px; border-radius:10px; margin-bottom:10px; }
+    .digits span { background:rgba(255,255,255,0.14); color:#fff; font-weight:800; width:26px; height:30px; display:grid; place-items:center; border-radius:6px; }
+    .ftr { background:#08182d; color:#cbd5e1; padding:36px 20px 22px; }
+    .ftr-in { max-width:1220px; margin:0 auto 20px; display:grid; grid-template-columns:1.4fr 1fr 1fr 1.2fr; gap:24px; font-size:12.5px; }
+    .ftr h4 { color:#fff; margin:0 0 10px; }
+    .ftr-bot { max-width:1220px; margin:0 auto; padding-top:16px; border-top:1px solid rgba(255,255,255,0.1); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:12px; }
+    @media (max-width:900px) { .hero-in, .main-grid, .ftr-in { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="atlm-bar">
+    <div class="atlm-bar-inner">
+      <div class="atlm-bar-left">
+        <a href="../index.html" class="atlm-brand">ATLM-EDU.ID &middot; OJS Themes</a>
+        <select class="atlm-select" onchange="location.href=this.value">
+          <option value="01-joimedlabs.html" selected>01. JoIMedLabS / AIPTLMI Style (Hero + Stats)</option>
+          <option value="02-mdpi.html">02. MDPI Style (3-Kolom + Volume Browser)</option>
+          <option value="03-nature.html">03. Nature Medicine Style (Editorial Magazine)</option>
+          <option value="04-sciencedirect.html">04. ScienceDirect / Elsevier Style (Cover + Tabs)</option>
+          <option value="05-plos.html">05. PLOS ONE Style (Modern Open-Science Grid)</option>
+        </select>
+      </div>
+      <div class="atlm-bar-right">
+        <a href="../css/01-modern-clinical-hero.css" download class="atlm-btn">Download CSS</a>
+        <a href="https://www.atlm-edu.id/p/kontak.html" target="_blank" rel="noopener" class="atlm-btn primary">Pesan Jasa Custom OJS</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="util"><div class="util-in"><div class="util-badges"><span>E-ISSN: 2974-2584</span><span>P-ISSN: 2975-4918</span><span>Open Access CC BY-SA 4.0</span></div><div class="util-act"><span>Login</span><span>Register</span><a href="#submit" class="util-cta">Submit Manuscript</a></div></div></div>
+  <header class="hdr"><div class="hdr-in"><div class="hdr-title">Journal of Indonesian Medical Laboratory and Science (JoIMedLabS)</div><ul class="nav"><li class="active"><a href="#cur">Current</a></li><li><a href="#arc">Archives</a></li><li><a href="#pol">Policies</a></li><li><a href="#sub">Submissions</a></li><li><a href="#ed">People</a></li></ul></div></header>
+
+  <section class="hero">
+    <div class="hero-in">
+      <div>
+        <span class="badge">JOIMEDLABS</span>
+        <h1>Journal of Indonesian Medical Laboratory and Science</h1>
+        <p>Open-access peer-reviewed journal focusing on Medical Laboratory Technology (TLM): hematology, clinical chemistry, immunoserology, microbiology, and clinical toxicology.</p>
+        <div class="hero-btns"><a href="#sub" class="hbtn p">Submit Your Paper</a><a href="#cur" class="hbtn s">Explore Latest Issue</a></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>96</b><span>Published Articles</span></div>
+        <div class="stat"><b>13</b><span>Published Issues</span></div>
+        <div class="stat"><b>290</b><span>Global Authors</span></div>
+        <div class="stat"><b>100%</b><span>Open Access</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cfp-wrap"><div class="cfp"><div><span class="cfp-tag">CALL FOR PAPERS</span><h2 style="margin:0 0 3px;font-size:16px;">Call for Papers: Submit Your Original Research Manuscript</h2><p style="margin:0;color:#64748b;font-size:13px;">Double-blind peer review &middot; Crossref DOI &middot; Open Access</p></div><a href="#sub" style="font-weight:700;color:#0c2340;font-size:13px;">Read Details &rarr;</a></div></div>
+
+  <div class="idx-wrap"><div class="idx-t">Abstracting, Indexing &amp; Partner Repositories</div><div class="idx-row"><div class="idx">WorldCat<small>Global Library</small></div><div class="idx">ROAD<small>ISSN Directory</small></div><div class="idx">Crossref<small>DOI Member</small></div><div class="idx">SINTA<small>SINTA 5 Accredited</small></div><div class="idx">Google Scholar<small>Citations</small></div><div class="idx">Garuda<small>Kemendikbud</small></div></div></div>
+
+  <div class="main-grid">
+    <main>
+      <div class="panel">
+        <div class="issue-head"><div class="cover"><span>JoIMedLabS</span><span>Vol. 7 No. 2<br>Oct 2026</span></div><div><div style="font-size:11px;font-weight:800;color:#059669;">CURRENT ISSUE</div><h2 style="margin:2px 0;font-size:18px;">October 2026</h2><span style="font-size:12.5px;color:#64748b;">Published: Oct 30, 2026 &middot; Open Access</span></div></div>
+        <div class="art"><h3>Effectiveness of a modified double-trap mosquito device with rice straw infusion attractant</h3><div class="meta">Aisya Latisa, Roso Nurimansyah, Sri Nursoni, Nico Nurnadio</div><p style="margin:0;color:#475569;font-size:13px;">The modified double-trap mosquito device combines ovitrap and gravidtrap functions in a single container...</p><div class="pills"><span class="pill doi">10.33030/joimedlabs.v7i2.314</span><span class="pill">Views: 452</span><span class="pill cit">Scholar Citations</span><span class="pill">pp. 25–36</span></div><a href="#pdf" class="pdf-btn">PDF</a></div>
+        <div class="art"><h3>Differences in platelet counts using venous blood and capillary blood for TLM students</h3><div class="meta">Astrid Soryan, Paula Dwi Umlyah</div><p style="margin:0;color:#475569;font-size:13px;">Platelets play an essential role in hemostasis and blood clotting evaluation in routine hematology...</p><div class="pills"><span class="pill doi">10.33030/joimedlabs.v7i2.298</span><span class="pill">Views: 218</span><span class="pill cit">Scholar Citations</span><span class="pill">pp. 37–43</span></div><a href="#pdf" class="pdf-btn">PDF</a></div>
+      </div>
+    </main>
+    <aside class="side">
+      <div class="sbox dark"><h4>Fast-Track Review</h4><p style="font-size:12.5px;color:#cbd5e1;margin:0 0 12px;">Submit your latest research manuscript today. Immediate Crossref DOI assignment.</p><a href="#guide" style="display:inline-block;background:#10b981;color:#052e16;font-weight:800;font-size:12px;padding:7px 14px;border-radius:8px;">Author Guidelines</a></div>
+      <div class="sbox"><h4>Supplementary Files</h4><div class="titem"><span>Journal Template</span><span class="ttag">DOCX</span></div><div class="titem"><span>Title Template</span><span class="ttag">DOCX</span></div><div class="titem"><span>Copyright Transfer</span><span class="ttag">DOCX</span></div></div>
+      <div class="sbox"><h4>Authoring &amp; Research Tools</h4><div class="titem"><span>Turnitin</span><span class="ttag">&le;20%</span></div><div class="titem"><span>Mendeley</span><span class="ttag">CSL</span></div><div class="titem"><span>Zotero</span><span class="ttag">Bib</span></div></div>
+      <div class="sbox"><h4>Visitor Statistics</h4><div class="digits"><span>0</span><span>1</span><span>0</span><span>2</span><span>8</span><span>4</span></div><div style="display:flex;justify-content:space-between;font-size:12px;color:#64748b;"><span>Today: <strong>329</strong></span><span>Online: <strong style="color:#10b981;">14</strong></span></div></div>
+    </aside>
+  </div>
+  <footer class="ftr"><div class="ftr-in"><div><h4>JoIMedLabS</h4><p>Published by AIPTLMI / TLM Indonesia. Indexed in SINTA, Garuda, Crossref.</p></div><div><h4>Explore</h4><p>Current Issue<br>Archives<br>Editorial Team</p></div><div><h4>For Authors</h4><p>Author Guidelines<br>Submissions<br>Publication Ethics</p></div><div><h4>Contact</h4><p>redaksi@joimedlabs.or.id</p></div></div><div class="ftr-bot"><span>&copy; 2026 JoIMedLabS</span><span>OJS 3 Theme by <a href="https://www.atlm-edu.id/" style="color:#6ee7b7;font-weight:700;">ATLM-EDU.ID</a></span></div></footer>
+</body>
+</html>
