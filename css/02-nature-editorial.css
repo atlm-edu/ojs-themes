@@ -365,3 +365,11 @@ a:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* === LAYOUT 02: Centered Editorial Masthead & Classic Reading Width === */
+.pkp_head_wrapper { max-width: 1080px; text-align: center; }
+.pkp_site_name_wrapper { flex-direction: column; justify-content: center; text-align: center; gap: 8px; }
+.pkp_navigation_primary { justify-content: center; }
+.pkp_structure_content { max-width: 1080px; grid-template-columns: minmax(0, 1fr) 265px; gap: 32px; }
+.pkp_structure_main { background: transparent; border: 0; box-shadow: none; padding: 8px 0; }
+.obj_article_summary { padding: 22px 0; }
+@media (max-width: 900px) { .pkp_structure_content { grid-template-columns: 1fr; } }

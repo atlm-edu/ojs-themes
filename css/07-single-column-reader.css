@@ -385,3 +385,10 @@ a:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* === LAYOUT 07: True Single-Column Focus Reader (Sidebar Moves Below) === */
+.pkp_head_wrapper { max-width: 880px; }
+.pkp_structure_content { max-width: 880px; grid-template-columns: 1fr; gap: 28px; }
+.pkp_structure_main { padding: 32px 34px; }
+.pkp_structure_sidebar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.pkp_structure_sidebar .block_make_submission { grid-column: 1 / -1; }
+@media (max-width: 700px) { .pkp_structure_main { padding: 20px; } .pkp_structure_sidebar { grid-template-columns: 1fr; } }

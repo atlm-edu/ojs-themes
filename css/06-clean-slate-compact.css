@@ -365,3 +365,10 @@ a:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* === LAYOUT 06: Left Compact Sidebar + High-Density Directory === */
+.pkp_structure_content { max-width: 1280px; grid-template-columns: 260px minmax(0, 1fr); gap: 22px; }
+.pkp_structure_sidebar { order: -1; }
+.pkp_structure_main { padding: 20px 22px; }
+.obj_article_summary { padding: 14px 12px; border-radius: 8px; transition: background 0.15s ease; }
+.obj_article_summary:hover { background: var(--ojs-bg); }
+@media (max-width: 900px) { .pkp_structure_content { grid-template-columns: 1fr; } .pkp_structure_sidebar { order: 0; } }

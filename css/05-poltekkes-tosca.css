@@ -365,3 +365,8 @@ a:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* === LAYOUT 05: Gradient Hero Header + 2-Column Article Card Grid === */
+.pkp_structure_head { background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%); border-top: 0; }
+.obj_issue_toc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.obj_article_summary { background: var(--ojs-bg); border: 1px solid var(--ojs-border); border-top: 3px solid var(--ojs-accent); border-radius: var(--ojs-radius); padding: 18px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 14px rgba(15,23,42,0.04); }
+@media (max-width: 780px) { .obj_issue_toc { grid-template-columns: 1fr; } }

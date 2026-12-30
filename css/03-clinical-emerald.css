@@ -365,3 +365,11 @@ a:hover {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/* === LAYOUT 03: Left Sidebar + Elevated Medical Article Cards === */
+.pkp_structure_content { grid-template-columns: 290px minmax(0, 1fr); }
+.pkp_structure_sidebar { order: -1; }
+.pkp_structure_main { background: transparent; border: 0; box-shadow: none; padding: 0; }
+.ojs-issue-header, .sinta-metrics-strip { background: var(--ojs-surface); padding: 20px; border-radius: var(--ojs-radius); border: 1px solid var(--ojs-border); box-shadow: 0 4px 16px rgba(15,23,42,0.04); }
+.obj_issue_toc { display: flex; flex-direction: column; gap: 14px; }
+.obj_article_summary { background: var(--ojs-surface); border: 1px solid var(--ojs-border); border-left: 4px solid var(--ojs-accent); border-radius: var(--ojs-radius); padding: 20px 22px; box-shadow: 0 4px 16px rgba(15,23,42,0.04); }
+@media (max-width: 900px) { .pkp_structure_content { grid-template-columns: 1fr; } .pkp_structure_sidebar { order: 0; } }
