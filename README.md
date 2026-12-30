@@ -19,6 +19,17 @@ Koleksi **5 desain tema OJS 3.x (Open Journal Systems)** siap pakai yang masing-
 
 ---
 
+## Checklist Kelengkapan Website Jurnal (Standar Arjuna / SINTA 2026)
+
+Seluruh tema disiapkan mengikuti **Permendiktisainteks No. 9 Tahun 2026** dan **Kepdirjen Sainteks No. 374/2026** (Kelengkapan Dasar Website Jurnal untuk Arjuna Gen 2):
+
+- **Identitas & Penerbit:** e-ISSN / p-ISSN dan nama Penerbit konsisten di *Header*, *Journal Description*, dan *Footer*.
+- **Indeksasi Wajib & Pendukung:** Slot khusus untuk **SINTA** (tautan ke profil jurnal di SINTA + nomor SK & masa berlaku), **Garuda**, **Dimensions**, **Crossref (DOI aktif)**, **Google Scholar**, dan **DOAJ**.
+- **Tata Kelola & Kebijakan (COPE):** Menu & blok untuk *Editorial Board* (min. 2 afiliasi), *Reviewer List* (min. 4 afiliasi), *Publication Ethics*, *Review Policy*, **Kebijakan Penggunaan AI**, dan *Author Fees / APC*.
+- **Perangkat Penulis & Statistik:** Blok *Paper Template (DOCX)*, *Reference Manager* (Mendeley/Zotero), serta *Visitor Statistics*.
+
+---
+
 ## Cara Pasang di OJS 3.3 / 3.4 (Tanpa Akses cPanel)
 
 1. Unduh salah satu file `.css` dari folder `css/`.
