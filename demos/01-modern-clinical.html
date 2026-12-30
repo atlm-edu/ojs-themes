@@ -10,7 +10,7 @@
     .atlm-bar-in { max-width:1160px; margin:0 auto; padding:0 24px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
     .atlm-left, .atlm-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
     .atlm-brand { font-weight:800; color:#023A15; text-decoration:none; margin-right:6px; font-size:13.5px; }
-    .atlm-select { height:34px; padding:0 12px; border:1px solid #d1d5db; border-radius:6px; background:#f9fafb; color:#111827; font-size:12.5px; font-weight:600; cursor:pointer; }
+    .atlm-select { height:34px; max-width:100%; padding:0 12px; border:1px solid #d1d5db; border-radius:6px; background:#f9fafb; color:#111827; font-size:12.5px; font-weight:600; cursor:pointer; }
     .atlm-btn { display:inline-block; padding:6px 13px; font-size:12px; font-weight:700; text-decoration:none; border:1px solid #d1d5db; border-radius:6px; color:#111827; background:#ffffff; }
     .atlm-btn.primary { background:#023A15; border-color:#023A15; color:#ffffff; }
 
@@ -84,7 +84,8 @@
     .ftr ul { list-style:none; margin:0; padding:0; }
     .ftr li { margin-bottom:6px; }
     .ftr-bot { max-width:1160px; margin:0 auto; padding:16px 24px 0; border-top:1px solid rgba(255,255,255,0.1); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; font-size:12px; }
-    @media (max-width:900px) { .hero-in, .idx-row, .main-grid, .ftr-in { grid-template-columns:1fr; } }
+    @media (max-width:900px) { .hero-in, .main-grid, .ftr-in { grid-template-columns:1fr; } .idx-row { grid-template-columns:repeat(3,1fr); } }
+    @media (max-width:600px) { .idx-row { grid-template-columns:repeat(2,1fr); } .issue-head { flex-direction:column; align-items:flex-start; } .hero { padding:24px 0 42px; } }
   </style>
 </head>
 <body>
