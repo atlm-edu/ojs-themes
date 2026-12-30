@@ -3,60 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Demo 05: PLOS ONE Open-Science Grid Style — ATLM-EDU.ID</title>
+  <title>Demo 05: PLOS Open-Science Grid Style — ATLM-EDU.ID</title>
   <style>
-    /* ATLM-EDU.ID Minimalist Switcher Bar */
-    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 20px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
-    .atlm-bar-inner { max-width:1120px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
-    .atlm-bar-left, .atlm-bar-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 24px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
+    .atlm-bar-in { max-width:1160px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+    .atlm-left, .atlm-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
     .atlm-brand { font-weight:800; color:#023A15; text-decoration:none; margin-right:6px; font-size:13.5px; }
     .atlm-select { height:34px; padding:0 12px; border:1px solid #d1d5db; border-radius:6px; background:#f9fafb; color:#111827; font-size:12.5px; font-weight:600; cursor:pointer; }
     .atlm-btn { display:inline-block; padding:6px 13px; font-size:12px; font-weight:700; text-decoration:none; border:1px solid #d1d5db; border-radius:6px; color:#111827; background:#ffffff; }
     .atlm-btn.primary { background:#023A15; border-color:#023A15; color:#ffffff; }
 
-    /* 05. PLOS ONE Open Science Style */
+    /* 05. PLOS Open Science — Clean Academic Slate & Navy */
     *, *::before, *::after { box-sizing:border-box; }
-    body { margin:0; background:#ffffff; color:#222222; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:14px; line-height:1.6; }
-    a { color:#1a428a; text-decoration:none; }
-    .plos-top { max-width:1080px; margin:0 auto; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
-    .plos-logo { font-size:26px; font-weight:800; color:#333; letter-spacing:-0.5px; }
-    .plos-logo span { color:#c00084; font-weight:400; }
-    .plos-nav { display:flex; gap:18px; align-items:center; font-size:14px; font-weight:600; }
-    .plos-hero { max-width:1080px; margin:0 auto 22px; padding:0 20px; }
-    .plos-hero-box { background:linear-gradient(125deg,#0b132b 0%,#1c2541 55%,#7209b7 100%); color:#fff; padding:54px 40px; }
-    .plos-hero-box h1 { margin:0; font-size:32px; font-weight:700; }
-    .plos-cta-strip { max-width:1040px; margin:0 auto 26px; border:2px solid #c00084; padding:16px 22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
-    .plos-apply { background:#1a428a; color:#fff; font-weight:700; font-size:12px; padding:10px 18px; }
-    /* 2-Column Visual Thumbnail Cards */
-    .plos-grid { max-width:1080px; margin:0 auto 44px; padding:0 20px; display:grid; grid-template-columns:1fr 1fr; gap:20px; }
-    .plos-card { border:1px solid #e5e7eb; display:grid; grid-template-columns:125px 1fr; background:#fff; }
-    .plos-thumb { background:linear-gradient(155deg,#e2e8f0,#cbd5e1); display:grid; place-items:center; font-size:11px; font-weight:700; color:#475569; }
-    .plos-body { padding:14px 16px; }
-    .plos-kicker { display:flex; justify-content:space-between; font-size:10.5px; color:#6b7280; text-transform:uppercase; font-weight:700; margin-bottom:6px; }
-    .plos-body h3 { margin:0 0 8px; font-size:15px; line-height:1.35; color:#111; }
-    .plos-body p { margin:0; font-size:12.5px; color:#4b5563; }
-    .plos-side-box { border:1px solid #e5e7eb; padding:18px; display:flex; flex-direction:column; gap:10px; }
-    .plos-btn-navy { background:#1a428a; color:#fff; padding:10px 14px; font-weight:700; font-size:12px; text-align:center; }
-    .plos-connect { background:#c00084; color:#fff; padding:18px; }
-    .ftr { background:#3c3c3c; color:#e5e5e5; padding:34px 20px; font-size:12.5px; }
-    .ftr-in { max-width:1080px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
-    @media (max-width:860px) { .plos-grid, .plos-card { grid-template-columns:1fr; } .plos-thumb { height:120px; } }
+    body { margin:0; background:#ffffff; color:#1f2937; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:14px; line-height:1.65; }
+    a { color:#1e3a8a; text-decoration:none; }
+    .plos-top { max-width:1160px; margin:0 auto; padding:14px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; border-bottom:1px solid #e5e7eb; }
+    .plos-logo { font-size:24px; font-weight:800; color:#111827; }
+    .plos-logo span { color:#1e3a8a; font-weight:400; }
+    .plos-nav { display:flex; gap:20px; font-size:13.5px; font-weight:600; }
+    .plos-hero { max-width:1160px; margin:24px auto; padding:0 24px; }
+    .plos-hero-box { background:#1e293b; color:#fff; padding:44px 36px; border-radius:6px; }
+    .plos-hero-box h1 { margin:0 0 6px; font-size:28px; font-weight:700; }
+    .plos-hero-box p { margin:0; color:#cbd5e1; font-size:14px; }
+    .plos-cta-strip { max-width:1112px; margin:0 auto 24px; border:1px solid #cbd5e1; border-left:4px solid #1e3a8a; padding:14px 20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; background:#f8fafc; }
+    .plos-apply { background:#1e3a8a; color:#fff; font-weight:700; font-size:12px; padding:8px 16px; border-radius:4px; }
+    .plos-grid { max-width:1160px; margin:0 auto 44px; padding:0 24px; display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+    .plos-card { border:1px solid #e5e7eb; display:grid; grid-template-columns:120px 1fr; background:#fff; }
+    .plos-thumb { background:#f1f5f9; display:grid; place-items:center; font-size:11px; font-weight:700; color:#64748b; }
+    .plos-body { padding:16px 18px; }
+    .plos-kicker { display:flex; justify-content:space-between; font-size:10.5px; color:#64748b; text-transform:uppercase; font-weight:700; margin-bottom:6px; }
+    .plos-body h3 { margin:0 0 6px; font-size:15px; line-height:1.38; color:#111827; }
+    .plos-body p { margin:0; font-size:13px; color:#4b5563; }
+    .plos-side-box { border:1px solid #e5e7eb; padding:18px; display:flex; flex-direction:column; gap:10px; background:#f8fafc; }
+    .plos-btn-navy { background:#1e3a8a; color:#fff; padding:9px 14px; font-weight:700; font-size:12px; text-align:center; border-radius:4px; }
+    .ftr { background:#1e293b; color:#cbd5e1; padding:28px 24px; font-size:12.5px; }
+    .ftr-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    @media (max-width:860px) { .plos-grid, .plos-card { grid-template-columns:1fr; } .plos-thumb { height:110px; } }
   </style>
 </head>
 <body>
   <div class="atlm-bar">
-    <div class="atlm-bar-inner">
-      <div class="atlm-bar-left">
+    <div class="atlm-bar-in">
+      <div class="atlm-left">
         <a href="../index.html" class="atlm-brand">ATLM-EDU.ID &middot; OJS Themes</a>
         <select class="atlm-select" onchange="location.href=this.value">
-          <option value="01-joimedlabs.html">01. JoIMedLabS / AIPTLMI Style (Hero + Stats)</option>
-          <option value="02-mdpi.html">02. MDPI Style (3-Kolom + Volume Browser)</option>
-          <option value="03-nature.html">03. Nature Medicine Style (Editorial Magazine)</option>
-          <option value="04-sciencedirect.html">04. ScienceDirect / Elsevier Style (Cover + Tabs)</option>
-          <option value="05-plos.html" selected>05. PLOS ONE Style (Modern Open-Science Grid)</option>
+          <option value="01-joimedlabs.html">01. JoIMedLabS / AIPTLMI Style</option>
+          <option value="02-mdpi.html">02. MDPI 3-Column Style</option>
+          <option value="03-nature.html">03. Nature Medicine Editorial</option>
+          <option value="04-sciencedirect.html">04. ScienceDirect Cover &amp; Tabs</option>
+          <option value="05-plos.html" selected>05. PLOS Open-Science Grid</option>
         </select>
       </div>
-      <div class="atlm-bar-right">
+      <div class="atlm-right">
         <a href="../css/05-plos.css" download class="atlm-btn">Download CSS</a>
         <a href="https://www.atlm-edu.id/p/kontak.html" target="_blank" rel="noopener" class="atlm-btn primary">Pesan Jasa Custom OJS</a>
       </div>
@@ -64,19 +62,21 @@
   </div>
 
   <header class="plos-top"><div class="plos-logo">PLOS <span>one</span></div><nav class="plos-nav"><a href="#about">About</a><a href="#browse">Browse</a><a href="#publish">Publish</a></nav></header>
-  <div class="plos-hero"><div class="plos-hero-box"><h1>A catalyst for better open science</h1></div></div>
-  <div class="plos-cta-strip"><div><strong style="color:#c00084;">Calling all experts!</strong><br><span style="font-size:13px;">PLOS ONE / JTLMI is seeking talented researchers to join our editorial board.</span></div><a href="#apply" class="plos-apply">APPLY NOW</a></div>
+  <div class="plos-hero"><div class="plos-hero-box"><h1>Open Science for Medical Laboratory</h1><p>Publikasi riset terbuka, transparan, dan terindeks SINTA &amp; DOAJ.</p></div></div>
+  <div class="plos-cta-strip"><div><strong>Call for Editorial Board</strong> &middot; <span style="font-size:13px;color:#4b5563;">Bergabung bersama tim reviewer nasional &amp; internasional.</span></div><a href="#apply" class="plos-apply">APPLY NOW</a></div>
 
   <div class="plos-grid">
-    <div class="plos-card"><div class="plos-thumb">IMG 1</div><div class="plos-body"><div class="plos-kicker"><span>HEMATOLOGY</span><span>12/02/2026</span></div><h3>A visual evaluation of blood smear review criteria on 5-part analyzers</h3><p>Prospective validation across clinical laboratories shows 38% reduction in manual smears.</p></div></div>
-    <div class="plos-card"><div class="plos-thumb">IMG 2</div><div class="plos-body"><div class="plos-kicker"><span>MICROBIOLOGY</span><span>11/30/2026</span></div><h3>Isothermal LAMP amplification for rapid Mycobacterium tuberculosis detection</h3><p>Diagnostic accuracy compared against culture and GeneXpert MTB/RIF assays.</p></div></div>
-    <div class="plos-card"><div class="plos-thumb">IMG 3</div><div class="plos-body"><div class="plos-kicker"><span>QUALITY CONTROL</span><span>11/25/2026</span></div><h3>Westgard multi-rule implementation in primary health center chemistry labs</h3><p>Improving analytical sigma metrics for routine glucose and cholesterol testing.</p></div></div>
-    <div style="display:flex;flex-direction:column;gap:14px;">
-      <div class="plos-side-box"><strong style="font-size:12px;">PUBLISH WITH PLOS</strong><a href="#ins" class="plos-btn-navy">SUBMISSION INSTRUCTIONS</a><a href="#sub" class="plos-btn-navy">SUBMIT YOUR MANUSCRIPT</a></div>
-      <div class="plos-connect"><strong style="font-size:13px;">CONNECT WITH US</strong><div style="font-size:12px;margin-top:6px;">Editorial Blog &middot; Open Science &middot; Peer Review</div></div>
+    <div class="plos-card" data-ojs-article><div class="plos-thumb">FIG 1</div><div class="plos-body"><div class="plos-kicker"><span>HEMATOLOGY</span><span>12/02/2026</span></div><h3>Evaluation of blood smear review criteria on 5-part analyzers</h3><p>Menurunkan beban apusan manual sebesar 38% tanpa melewatkan sel blas.</p></div></div>
+    <div class="plos-card" data-ojs-article><div class="plos-thumb">FIG 2</div><div class="plos-body"><div class="plos-kicker"><span>MICROBIOLOGY</span><span>11/30/2026</span></div><h3>Isothermal LAMP amplification for rapid tuberculosis detection</h3><p>Akurasi diagnostik dibandingkan kultur dan GeneXpert MTB/RIF.</p></div></div>
+    <div class="plos-card" data-ojs-article><div class="plos-thumb">FIG 3</div><div class="plos-body"><div class="plos-kicker"><span>QUALITY CONTROL</span><span>11/25/2026</span></div><h3>Westgard multi-rule implementation in chemistry laboratories</h3><p>Peningkatan nilai Six Sigma untuk pemeriksaan glukosa dan kolesterol.</p></div></div>
+    <div class="plos-side-box">
+      <strong style="font-size:13px;">PUBLISH WITH US</strong>
+      <a href="#ins" class="plos-btn-navy">SUBMISSION INSTRUCTIONS</a>
+      <a href="#sub" class="plos-btn-navy">SUBMIT YOUR MANUSCRIPT</a>
     </div>
   </div>
 
   <footer class="ftr"><div class="ftr-in"><span>&copy; 2026 PLOS-Style Open Science OJS 3</span><span>Theme by <a href="https://www.atlm-edu.id/" style="color:#86efac;font-weight:700;">ATLM-EDU.ID</a></span></div></footer>
+  <script src="../js/ojs-enhancements.js"></script>
 </body>
 </html>

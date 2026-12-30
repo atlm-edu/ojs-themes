@@ -3,118 +3,116 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Demo 02: MDPI Diagnostics 3-Column Style — ATLM-EDU.ID</title>
+  <title>Demo 02: MDPI 3-Column Style — ATLM-EDU.ID</title>
   <style>
-    /* ATLM-EDU.ID Minimalist Switcher Bar */
-    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 20px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
-    .atlm-bar-inner { max-width:1320px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
-    .atlm-bar-left, .atlm-bar-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 24px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
+    .atlm-bar-in { max-width:1240px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+    .atlm-left, .atlm-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
     .atlm-brand { font-weight:800; color:#023A15; text-decoration:none; margin-right:6px; font-size:13.5px; }
     .atlm-select { height:34px; padding:0 12px; border:1px solid #d1d5db; border-radius:6px; background:#f9fafb; color:#111827; font-size:12.5px; font-weight:600; cursor:pointer; }
     .atlm-btn { display:inline-block; padding:6px 13px; font-size:12px; font-weight:700; text-decoration:none; border:1px solid #d1d5db; border-radius:6px; color:#111827; background:#ffffff; }
     .atlm-btn.primary { background:#023A15; border-color:#023A15; color:#ffffff; }
 
-    /* 02. MDPI 3-Column Style (Sharp, Clean, Search-First) */
+    /* 02. MDPI Clean 3-Column Academic */
     *, *::before, *::after { box-sizing:border-box; }
-    body { margin:0; background:#ffffff; color:#222222; font-family:Arial,Helvetica,sans-serif; font-size:13.5px; line-height:1.55; }
+    body { margin:0; background:#ffffff; color:#1f2937; font-family:Arial,Helvetica,sans-serif; font-size:13.5px; line-height:1.6; }
     a { color:#0b6a7a; text-decoration:none; }
     a:hover { text-decoration:underline; }
-    .top-nav { background:#ffffff; border-bottom:1px solid #dddddd; padding:10px 20px; }
-    .top-nav-in { max-width:1320px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
-    .mdpi-logo { font-weight:900; font-size:18px; letter-spacing:1px; color:#111; border:2px solid #111; padding:2px 8px; }
-    .top-links { display:flex; gap:16px; font-size:13px; font-weight:600; color:#333; }
-    .search-box { display:flex; gap:6px; align-items:center; }
-    .search-box input { height:32px; padding:0 10px; border:1px solid #ccc; width:210px; font-size:12.5px; }
+    .top-nav { border-bottom:1px solid #e5e7eb; padding:10px 24px; }
+    .top-nav-in { max-width:1240px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .mdpi-logo { font-weight:900; font-size:17px; letter-spacing:1px; color:#111; border:2px solid #111; padding:2px 8px; }
+    .search-box { display:flex; gap:6px; }
+    .search-box input { height:32px; padding:0 10px; border:1px solid #d1d5db; width:220px; font-size:12.5px; }
     .search-box button { height:32px; padding:0 12px; background:#0b6a7a; color:#fff; border:0; font-weight:700; cursor:pointer; }
-    .banner { background:linear-gradient(120deg,#0f4c5c 0%,#1d7874 60%,#4ea8de 100%); color:#fff; padding:26px 20px; }
-    .banner-in { max-width:1320px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
-    .banner-left { display:flex; align-items:center; gap:18px; }
-    .j-icon { width:64px; height:64px; background:#ffffff; color:#0f4c5c; font-weight:900; display:grid; place-items:center; font-size:12px; border-radius:4px; }
-    .banner-stats { display:flex; gap:24px; flex-wrap:wrap; }
-    .bstat b { font-size:22px; display:block; }
-    .bstat span { font-size:11px; opacity:0.9; }
-    /* TRUE 3-COLUMN MDPI GRID */
-    .mdpi-grid { max-width:1320px; margin:24px auto 40px; padding:0 20px; display:grid; grid-template-columns:210px minmax(0,1fr) 290px; gap:24px; align-items:start; }
-    .left-menu h4 { font-size:12.5px; margin:16px 0 6px; color:#111; text-transform:uppercase; }
+
+    .banner { background:#0f4c5c; color:#fff; padding:26px 24px; }
+    .banner-in { max-width:1240px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
+    .banner-stats { display:flex; gap:26px; flex-wrap:wrap; }
+    .bstat b { font-size:21px; display:block; }
+    .bstat span { font-size:11px; color:#cbd5e1; }
+
+    .mdpi-grid { max-width:1240px; margin:28px auto 44px; padding:0 24px; display:grid; grid-template-columns:210px minmax(0,1fr) 280px; gap:28px; align-items:start; }
+    .left-menu h4 { font-size:12px; margin:18px 0 8px; color:#111; text-transform:uppercase; letter-spacing:0.4px; }
     .left-menu h4:first-child { margin-top:0; }
     .left-menu ul { list-style:none; margin:0; padding:0; }
-    .left-menu li { border-bottom:1px solid #f0f0f0; }
-    .left-menu a { display:block; padding:5px 0; font-size:12.5px; color:#0b6a7a; }
-    .center-col h2 { margin:0 0 10px; font-size:22px; font-style:italic; }
+    .left-menu li { border-bottom:1px solid #f1f5f9; }
+    .left-menu a { display:block; padding:6px 0; font-size:12.5px; }
+
+    .center-col h2 { margin:0 0 8px; font-size:21px; }
     .oa-strip { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 18px; }
-    .oa-tag { border:1px solid #ccc; padding:4px 10px; font-size:11.5px; background:#fafafa; font-weight:700; }
-    .alert-bar { background:#f3f6f8; border:1px solid #dce4e8; padding:12px 16px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:20px; }
-    .art-item { border-bottom:1px solid #e5e5e5; padding:16px 0; }
-    .art-badge { display:inline-block; background:#e6f4f1; color:#0b6a7a; font-size:11px; font-weight:700; padding:2px 7px; margin-right:6px; }
-    .art-item h3 { margin:6px 0; font-size:15.5px; color:#0b6a7a; }
-    .mini-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:16px; padding-top:16px; border-top:1px solid #e5e5e5; }
-    .mini-card { border:1px solid #e5e5e5; padding:12px; background:#fafafa; }
-    .mini-card h4 { margin:6px 0; font-size:13px; color:#0b6a7a; }
-    .right-col h3 { font-size:14px; margin:0 0 10px; border-bottom:2px solid #0b6a7a; padding-bottom:6px; }
-    .hi-card { border:1px solid #e5e5e5; padding:12px; margin-bottom:10px; background:#fff; }
-    .hi-card h4 { margin:4px 0 6px; font-size:13px; color:#0b6a7a; }
-    .ftr { background:#f4f4f4; border-top:1px solid #ddd; padding:28px 20px; font-size:12px; color:#555; }
-    .ftr-in { max-width:1320px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
-    @media (max-width:980px) { .mdpi-grid, .mini-grid { grid-template-columns:1fr; } }
+    .oa-tag { border:1px solid #d1d5db; padding:4px 10px; font-size:11.5px; background:#f9fafb; font-weight:700; }
+    .art-item { border-bottom:1px solid #e5e7eb; padding:16px 0; }
+    .art-badge { display:inline-block; background:#e6f4f1; color:#0b6a7a; font-size:11px; font-weight:700; padding:2px 8px; margin-right:6px; }
+    .art-item h3 { margin:6px 0; font-size:15.5px; line-height:1.4; }
+    .abs-box { display:none; margin-top:10px; padding:10px 12px; background:#f8fafc; border-left:3px solid #0b6a7a; font-size:12.5px; }
+    .abs-box.is-open { display:block; }
+
+    .right-col h3 { font-size:14px; margin:0 0 12px; border-bottom:2px solid #0b6a7a; padding-bottom:6px; }
+    .hi-card { border:1px solid #e5e7eb; padding:12px 14px; margin-bottom:12px; }
+    .hi-card h4 { margin:6px 0; font-size:13px; line-height:1.4; }
+    .ftr { background:#f8fafc; border-top:1px solid #e5e7eb; padding:24px; font-size:12px; color:#4b5563; }
+    .ftr-in { max-width:1240px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+    @media (max-width:960px) { .mdpi-grid { grid-template-columns:1fr; } }
   </style>
 </head>
 <body>
   <div class="atlm-bar">
-    <div class="atlm-bar-inner">
-      <div class="atlm-bar-left">
+    <div class="atlm-bar-in">
+      <div class="atlm-left">
         <a href="../index.html" class="atlm-brand">ATLM-EDU.ID &middot; OJS Themes</a>
         <select class="atlm-select" onchange="location.href=this.value">
-          <option value="01-joimedlabs.html">01. JoIMedLabS / AIPTLMI Style (Hero + Stats)</option>
-          <option value="02-mdpi.html" selected>02. MDPI Style (3-Kolom + Volume Browser)</option>
-          <option value="03-nature.html">03. Nature Medicine Style (Editorial Magazine)</option>
-          <option value="04-sciencedirect.html">04. ScienceDirect / Elsevier Style (Cover + Tabs)</option>
-          <option value="05-plos.html">05. PLOS ONE Style (Modern Open-Science Grid)</option>
+          <option value="01-joimedlabs.html">01. JoIMedLabS / AIPTLMI Style</option>
+          <option value="02-mdpi.html" selected>02. MDPI 3-Column Style</option>
+          <option value="03-nature.html">03. Nature Medicine Editorial</option>
+          <option value="04-sciencedirect.html">04. ScienceDirect Cover &amp; Tabs</option>
+          <option value="05-plos.html">05. PLOS Open-Science Grid</option>
         </select>
       </div>
-      <div class="atlm-bar-right">
+      <div class="atlm-right">
         <a href="../css/02-mdpi.css" download class="atlm-btn">Download CSS</a>
         <a href="https://www.atlm-edu.id/p/kontak.html" target="_blank" rel="noopener" class="atlm-btn primary">Pesan Jasa Custom OJS</a>
       </div>
     </div>
   </div>
 
-  <div class="top-nav"><div class="top-nav-in"><div style="display:flex;align-items:center;gap:20px;"><span class="mdpi-logo">MDPI</span><div class="top-links"><a href="#j">Journals</a><a href="#t">Topics</a><a href="#a">Author Services</a><a href="#ab">About</a></div></div><div class="search-box"><input type="text" placeholder="Search articles, authors..." /><button>Search</button></div></div></div>
-
-  <div class="banner"><div class="banner-in"><div class="banner-left"><div class="j-icon">JTLMI</div><div><div style="font-size:24px;font-weight:800;">diagnostics &middot; JTLMI</div><div style="font-size:12.5px;opacity:0.9;">An Open Access Medical Laboratory Journal</div></div></div><div class="banner-stats"><div class="bstat"><b>3.3</b><span>Impact Factor</span></div><div class="bstat"><b>6.9</b><span>CiteScore</span></div><div class="bstat"><b>21 days</b><span>First Decision</span></div><div class="bstat"><b>3 days</b><span>Acceptance to Pub</span></div></div></div></div>
+  <div class="top-nav"><div class="top-nav-in"><div style="display:flex;align-items:center;gap:18px;"><span class="mdpi-logo">MDPI</span><span style="font-size:13px;font-weight:700;">Journals &middot; Topics &middot; Author Services</span></div><div class="search-box"><input type="text" placeholder="Filter artikel..." data-ojs-filter /><button type="button">Search</button></div></div></div>
+  <div class="banner"><div class="banner-in"><div><div style="font-size:23px;font-weight:800;">diagnostics &middot; JTLMI</div><div style="font-size:13px;color:#e2e8f0;">Open Access Medical Laboratory Journal</div></div><div class="banner-stats"><div class="bstat"><b>3.3</b><span>Impact Factor</span></div><div class="bstat"><b>6.9</b><span>CiteScore</span></div><div class="bstat"><b>21 days</b><span>First Decision</span></div></div></div></div>
 
   <div class="mdpi-grid">
     <aside class="left-menu">
-      <h4>Journal Information</h4>
-      <ul><li><a href="#h">Journal Home</a></li><li><a href="#aim">Aims &amp; Scope</a></li><li><a href="#idx">Indexing &amp; Archiving</a></li><li><a href="#ins">Instructions for Authors</a></li><li><a href="#apc">Article Processing Charge</a></li></ul>
+      <h4>Journal Menu</h4>
+      <ul><li><a href="#h">Journal Home</a></li><li><a href="#aim">Aims &amp; Scope</a></li><li><a href="#idx">Indexing</a></li><li><a href="#ins">Author Guidelines</a></li></ul>
       <h4>Volumes &amp; Issues</h4>
-      <ul><li><a href="#v16">Vol. 16 (2026)</a></li><li><a href="#v15">Vol. 15 (2025)</a></li><li><a href="#v14">Vol. 14 (2024)</a></li><li><a href="#v13">Vol. 13 (2023)</a></li></ul>
+      <ul><li><a href="#v16">Vol. 16 (2026)</a></li><li><a href="#v15">Vol. 15 (2025)</a></li><li><a href="#v14">Vol. 14 (2024)</a></li></ul>
     </aside>
 
     <main class="center-col">
-      <h2>Diagnostics &amp; Medical Laboratory</h2>
-      <p>International, peer-reviewed, open access journal on medical diagnostics and laboratory medicine published semimonthly online. Indexed in SINTA, Scopus, PubMed, and DOAJ.</p>
-      <div class="oa-strip"><span class="oa-tag">Open Access</span><span class="oa-tag">Indexed in SINTA &amp; PubMed</span><span class="oa-tag">Full-text XML</span><span class="oa-tag">ISSN: 2075-4418</span></div>
-      <div class="alert-bar"><div><strong>Get Alerted!</strong> Add your email address to receive forthcoming issues.</div><button style="background:#0b6a7a;color:#fff;border:0;padding:7px 14px;font-weight:700;cursor:pointer;">Subscribe</button></div>
+      <h2>Diagnostics &amp; Laboratory Medicine</h2>
+      <p style="margin:0 0 12px;color:#4b5563;">Jurnal internasional akses terbuka bidang diagnostik klinik dan teknologi laboratorium medik.</p>
+      <div class="oa-strip"><span class="oa-tag">Open Access</span><span class="oa-tag">SINTA &amp; PubMed</span><span class="oa-tag">ISSN: 2075-4418</span></div>
 
-      <h3 style="margin:0 0 8px;font-size:16px;">All Articles (21,538) &rarr;</h3>
-      <div class="art-item"><span class="art-badge">Article</span><span class="art-badge">Open Access</span><h3>Development and Internal Validation of Models to Predict Blood Glucose Control Using OGTT Criteria</h3><div style="font-size:12px;color:#555;">Amir Ziaee, Ahmad Kiani, Yaprak Engin-Ustun &middot; <em>Diagnostics</em> 2026, 16(24), 4072</div></div>
-      <div class="art-item"><span class="art-badge">Review</span><span class="art-badge">Open Access</span><h3>From Sputum to Swab: Recent Advances in Tuberculosis Diagnostics and Biomarkers</h3><div style="font-size:12px;color:#555;">Esmee G. Chaudhuri, Anjali A. Devdani &middot; <em>Diagnostics</em> 2026, 16(24), 4065</div></div>
-
-      <div class="mini-grid">
-        <div class="mini-card"><span class="art-badge">Interesting Images</span><h4>Multimodal LLMs in Vertebral Fracture Assessment</h4><span style="font-size:11.5px;color:#666;">30 Dec 2026</span></div>
-        <div class="mini-card"><span class="art-badge">Article</span><h4>Early Diagnosis of Malaria with Automated Smear AI</h4><span style="font-size:11.5px;color:#666;">29 Dec 2026</span></div>
-        <div class="mini-card"><span class="art-badge">Communication</span><h4>Point-of-Care Hematology Quality Control</h4><span style="font-size:11.5px;color:#666;">28 Dec 2026</span></div>
-      </div>
+      <article class="art-item" data-ojs-article>
+        <span class="art-badge">Article</span><span class="art-badge">Open Access</span>
+        <h3><a href="#a1" data-ojs-toggle="m1">Validation of Models to Predict Blood Glucose Control Using OGTT Criteria</a></h3>
+        <div style="font-size:12px;color:#64748b;">Amir Ziaee, Ahmad Kiani &middot; <em>Diagnostics</em> 2026, 16(24), 4072</div>
+        <div id="m1" class="abs-box">Model prediksi berbasis kriteria OGTT menunjukkan akurasi tinggi dalam pemantauan pasien diabetes gestasional.</div>
+      </article>
+      <article class="art-item" data-ojs-article>
+        <span class="art-badge">Review</span><span class="art-badge">Open Access</span>
+        <h3><a href="#a2" data-ojs-toggle="m2">From Sputum to Swab: Advances in Tuberculosis Diagnostics</a></h3>
+        <div style="font-size:12px;color:#64748b;">Esmee G. Chaudhuri, Anjali A. Devdani &middot; <em>Diagnostics</em> 2026, 16(24), 4065</div>
+        <div id="m2" class="abs-box">Tinjauan metode molekuler terbaru untuk deteksi cepat Mycobacterium tuberculosis pada sampel non-sputum.</div>
+      </article>
     </main>
 
     <aside class="right-col">
-      <h3>Highly Accessed Articles</h3>
-      <div class="hi-card"><span class="art-badge">Review</span><h4>Time Below Range in Diabetes Technology: True or False?</h4><span style="font-size:11.5px;color:#666;">14 Dec 2026 &middot; 3,210 views</span></div>
-      <div class="hi-card"><span class="art-badge">Article</span><h4>Validation of Preanalytical Storage Conditions for Hematology</h4><span style="font-size:11.5px;color:#666;">09 Dec 2026 &middot; 2,840 views</span></div>
-      <div class="hi-card"><span class="art-badge">Article</span><h4>Radiographic &amp; Lab Evaluation of Pediatric Sepsis</h4><span style="font-size:11.5px;color:#666;">04 Dec 2026 &middot; 1,920 views</span></div>
+      <h3>Highly Accessed</h3>
+      <div class="hi-card"><span class="art-badge">Review</span><h4>Time Below Range in Diabetes Technology</h4><span style="font-size:11.5px;color:#64748b;">3,210 views</span></div>
+      <div class="hi-card"><span class="art-badge">Article</span><h4>Preanalytical Storage Conditions for Hematology</h4><span style="font-size:11.5px;color:#64748b;">2,840 views</span></div>
     </aside>
   </div>
 
-  <footer class="ftr"><div class="ftr-in"><span>&copy; 2026 Diagnostics / MDPI-Style OJS 3</span><span>Theme by <a href="https://www.atlm-edu.id/" style="font-weight:700;">ATLM-EDU.ID</a></span></div></footer>
+  <footer class="ftr"><div class="ftr-in"><span>&copy; 2026 MDPI-Style OJS 3</span><span>Theme by <a href="https://www.atlm-edu.id/" style="font-weight:700;">ATLM-EDU.ID</a></span></div></footer>
+  <script src="../js/ojs-enhancements.js"></script>
 </body>
 </html>
