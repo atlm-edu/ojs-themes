@@ -1,6 +1,6 @@
 # 5 Karakter Tema OJS 3 Siap Akreditasi SINTA — ATLM-EDU.ID
 
-Koleksi **5 desain tema OJS 3.x (Open Journal Systems)** siap pakai yang masing-masing mengadopsi struktur layout jurnal ilmiah ternama (**JoIMedLabS/AIPTLMI**, **MDPI**, **Nature Medicine**, **ScienceDirect/Elsevier**, dan **PLOS ONE**).
+Koleksi **5 desain tema OJS 3.x (Open Journal Systems)** siap pakai yang masing-masing memiliki **struktur layout berbeda**, bersih, dan disesuaikan dengan standar akreditasi jurnal Indonesia (**Permendiktisainteks No. 9 Tahun 2026** & **Kepdirjen Sainteks No. 374/2026**).
 
 - **Live Showcase:** `https://atlm-edu.github.io/ojs-themes/`
 - **Portal Utama & Jasa Desain OJS:** [Online Text Book ATLM (atlm-edu.id)](https://www.atlm-edu.id/)
@@ -11,11 +11,11 @@ Koleksi **5 desain tema OJS 3.x (Open Journal Systems)** siap pakai yang masing-
 
 | No | Nama Tema | Karakter Layout & Visual | Demo & CSS |
 |----|-----------|--------------------------|------------|
-| 01 | **JoIMedLabS / AIPTLMI Style** | Hero navy-emerald + 2x2 statistik, *Call for Papers* melayang, strip indeksasi SINTA, & sidebar tools | `demos/01-joimedlabs.html` · `css/01-modern-clinical-hero.css` |
-| 02 | **MDPI 3-Column Portal** | Layout 3 kolom (menu volume di kiri, artikel + search di tengah, *Highly Accessed* di kanan) | `demos/02-mdpi.html` · `css/02-mdpi.css` |
-| 03 | **Nature Editorial Magazine** | Masthead putih klasik, hero editorial 2 kolom (*Cover Story*), & daftar artikel ber-thumbnail | `demos/03-nature.html` · `css/03-nature.css` |
-| 04 | **ScienceDirect / Elsevier Style** | Banner jurnal + *CiteScore / Impact Factor*, tab navigasi horizontal, & grid artikel 4 kolom | `demos/04-sciencedirect.html` · `css/04-sciencedirect.css` |
-| 05 | **PLOS Open-Science Grid** | Desain open-science modern dengan hero penuh & kartu artikel 2 kolom ber-thumbnail | `demos/05-plos.html` · `css/05-plos.css` |
+| 01 | **Modern Clinical Hero** | Hero navy-hijau + 2x2 statistik, *Call for Papers* melayang, strip indeksasi SINTA/Garuda, & sidebar tools | `demos/01-modern-clinical.html` · `css/01-modern-clinical.css` |
+| 02 | **Tri-Column Academic Portal** | Layout 3 kolom (menu volume di kiri, artikel + filter di tengah, artikel populer di kanan) | `demos/02-tricolumn-portal.html` · `css/02-tricolumn-portal.css` |
+| 03 | **Editorial Magazine Prestige** | Masthead putih klasik, hero editorial 2 kolom (*Cover Story*), & daftar artikel ber-thumbnail | `demos/03-editorial-magazine.html` · `css/03-editorial-magazine.css` |
+| 04 | **Cover & Tabs Scholarly** | Banner jurnal + cover & metrik, tab navigasi horizontal, & grid artikel 4 kolom | `demos/04-cover-tabs.html` · `css/04-cover-tabs.css` |
+| 05 | **Open-Science Visual Grid** | Desain open-science modern dengan hero penuh & kartu artikel 2 kolom ber-thumbnail | `demos/05-openscience-grid.html` · `css/05-openscience-grid.css` |
 
 ---
 
@@ -36,6 +36,7 @@ Seluruh tema disiapkan mengikuti **Permendiktisainteks No. 9 Tahun 2026** dan **
 2. Login ke dashboard OJS sebagai **Journal Manager**.
 3. Buka **Settings → Website → Appearance → Setup**.
 4. Pada bagian **Journal Style Sheet**, unggah file `.css` yang dipilih lalu klik **Save**.
+5. *(Opsional)* Tambahkan `js/ojs-enhancements.js` melalui **Custom Footer** untuk mengaktifkan toggle abstrak, copy DOI 1-klik, filter artikel, dan tab.
 
 ---
 
