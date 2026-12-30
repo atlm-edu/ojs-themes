@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Demo 04: Cover &amp; Tabs Scholarly Style — ATLM-EDU.ID</title>
   <style>
-    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 24px; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
-    .atlm-bar-in { max-width:1160px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
+    .atlm-bar { background:#ffffff; border-top:4px solid #023A15; border-bottom:1px solid #e5e7eb; padding:10px 0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:13px; position:sticky; top:0; z-index:9999; }
+    .atlm-bar-in { max-width:1160px; margin:0 auto; padding:0 24px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; }
     .atlm-left, .atlm-right { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
     .atlm-brand { font-weight:800; color:#023A15; text-decoration:none; margin-right:6px; font-size:13.5px; }
     .atlm-select { height:34px; padding:0 12px; border:1px solid #d1d5db; border-radius:6px; background:#f9fafb; color:#111827; font-size:12.5px; font-weight:600; cursor:pointer; }
@@ -17,16 +17,16 @@
     *, *::before, *::after { box-sizing:border-box; }
     body { margin:0; background:#ffffff; color:#1f2937; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; font-size:14px; line-height:1.6; }
     a { color:#006380; text-decoration:none; }
-    .sd-top { background:#fff; border-bottom:1px solid #e5e7eb; padding:10px 24px; }
-    .sd-top-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; font-size:13px; }
-    .sd-banner { background:#eef5f0; border-bottom:1px solid #d1dfd6; color:#111827; padding:26px 24px; }
-    .sd-banner-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
+    .sd-top { background:#fff; border-bottom:1px solid #e5e7eb; padding:10px 0; }
+    .sd-top-in { max-width:1160px; margin:0 auto; padding:0 24px; display:flex; justify-content:space-between; align-items:center; font-size:13px; }
+    .sd-banner { background:#eef5f0; border-bottom:1px solid #d1dfd6; color:#111827; padding:26px 0; }
+    .sd-banner-in { max-width:1160px; margin:0 auto; padding:0 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
     .sd-jleft { display:flex; align-items:center; gap:18px; }
     .sd-cover { width:80px; height:106px; background:#023A15; color:#fff; padding:10px; font-size:10px; font-weight:700; border:2px solid #fff; box-shadow:0 2px 8px rgba(0,0,0,0.12); display:flex; flex-direction:column; justify-content:space-between; }
     .sd-metrics { display:flex; gap:28px; }
     .sd-metrics div b { font-size:22px; display:block; color:#023A15; }
-    .sd-subbar { background:#fff; border-bottom:1px solid #e5e7eb; padding:10px 24px; }
-    .sd-subbar-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .sd-subbar { background:#fff; border-bottom:1px solid #e5e7eb; padding:10px 0; }
+    .sd-subbar-in { max-width:1160px; margin:0 auto; padding:0 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
     .sd-tabs { display:flex; gap:20px; font-size:13.5px; font-weight:600; }
     .sd-actions { display:flex; gap:8px; align-items:center; }
     .sd-actions input { height:32px; padding:0 10px; border:1px solid #d1d5db; font-size:12.5px; }
@@ -43,8 +43,8 @@
     .art-cell { border-top:1px solid #e5e7eb; padding-top:12px; }
     .art-cell small { color:#6b7280; display:block; margin-bottom:4px; }
     .art-cell h4 { margin:0 0 8px; font-size:14px; color:#111827; line-height:1.42; }
-    .ftr { background:#f8fafc; border-top:1px solid #e5e7eb; padding:28px 24px; font-size:12.5px; color:#4b5563; }
-    .ftr-in { max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; }
+    .ftr { background:#f8fafc; border-top:1px solid #e5e7eb; padding:28px 0; font-size:12.5px; color:#4b5563; }
+    .ftr-in { max-width:1160px; margin:0 auto; padding:0 24px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; }
     @media (max-width:960px) { .about-grid, .sd-speed, .art-grid4 { grid-template-columns:1fr; } }
   </style>
 </head>
