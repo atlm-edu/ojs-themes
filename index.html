@@ -3,25 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Katalog 10 Tema OJS 3 Siap Pakai (SINTA Ready) — ATLM-EDU.ID</title>
+  <title>5 Karakter Tema OJS 3 Siap Akreditasi SINTA — ATLM-EDU.ID</title>
   <style>
     * { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: #f8fafc;
-      color: #1a1a1a;
+      color: #0f172a;
       line-height: 1.6;
     }
-    .wrap {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 32px 20px 60px;
-    }
     .top-bar {
-      border-top: 6px solid #023A15;
-      border-bottom: 1px solid #e5e5e5;
-      padding: 18px 20px;
+      border-top: 5px solid #023A15;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 16px 20px;
       background: #ffffff;
     }
     .top-inner {
@@ -33,83 +28,50 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-    .brand {
-      font-weight: 800;
-      font-size: 16px;
-      color: #023A15;
-      text-decoration: none;
-    }
+    .brand { font-weight: 800; font-size: 16px; color: #023A15; text-decoration: none; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 34px 20px 64px; }
     .hero {
       padding-bottom: 24px;
       margin-bottom: 28px;
-      border-bottom: 1.5px solid #023A15;
+      border-bottom: 1.5px solid #cbd5e1;
     }
-    .hero h1 {
-      font-size: 28px;
-      line-height: 1.25;
-      margin: 0 0 10px;
-      color: #111111;
-    }
-    .hero p {
-      font-size: 15px;
-      color: #444444;
-      margin: 0;
-      max-width: 820px;
-    }
+    .hero h1 { font-size: 28px; line-height: 1.25; margin: 0 0 10px; }
+    .hero p { font-size: 15px; color: #475569; margin: 0; max-width: 840px; }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 22px;
     }
     .card {
       border: 1px solid #e2e8f0;
       border-radius: 16px;
       background: #ffffff;
-      padding: 22px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
       box-shadow: 0 4px 18px rgba(15, 23, 42, 0.045);
       transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
     .card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.09);
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
     }
-    .swatch-bar {
-      height: 8px;
-      width: 100%;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    .card-num {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: #023A15;
-    }
-    .card h2 {
-      font-size: 17px;
-      margin: 4px 0 8px;
-      color: #111111;
-    }
-    .card p {
-      font-size: 13.5px;
-      color: #555555;
-      margin: 0;
-    }
+    .swatch-bar { height: 8px; width: 100%; border-radius: 999px; margin-bottom: 12px; }
+    .card-num { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; color: #023A15; }
+    .card h2 { font-size: 18px; margin: 6px 0 8px; color: #0f172a; }
+    .card p { font-size: 13.5px; color: #475569; margin: 0; }
     .card-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      padding-top: 12px;
-      border-top: 1px solid #eeeeee;
+      padding-top: 14px;
+      border-top: 1px solid #f1f5f9;
     }
     .btn {
       display: inline-block;
-      padding: 8px 15px;
+      padding: 8px 16px;
       font-size: 12.5px;
       font-weight: 700;
       text-decoration: none;
@@ -119,18 +81,11 @@
       background: #ffffff;
       transition: all 0.2s ease;
     }
-    .btn:hover {
-      background: #f2f7f4;
-    }
-    .btn.primary {
-      background: #023A15;
-      color: #ffffff;
-    }
-    .btn.primary:hover {
-      background: #03521e;
-    }
+    .btn:hover { background: #f0fdf4; }
+    .btn.primary { background: #023A15; color: #ffffff; }
+    .btn.primary:hover { background: #03521e; }
     .cta-box {
-      margin-top: 36px;
+      margin-top: 38px;
       padding: 26px;
       border: 1px solid #e2e8f0;
       border-left: 5px solid #023A15;
@@ -155,49 +110,74 @@
 
   <div class="wrap">
     <div class="hero">
-      <h1>10 Template Tema OJS 3 Siap Pakai (SINTA &amp; DOAJ Ready)</h1>
-      <p>Dirancang khusus untuk jurnal kesehatan, TLM, kedokteran, dan akademik. Bisa langsung dipasang melalui <strong>Journal Style Sheet (.css)</strong> tanpa akses cPanel. Versi gratis bebas digunakan dengan mempertahankan tautan kredit <strong>ATLM-EDU.ID</strong> di footer.</p>
+      <h1>5 Karakter Desain Tema OJS 3 Siap Akreditasi SINTA</h1>
+      <p>Masing-masing tema memiliki <strong>arsitektur layout, hero, kartu artikel, dan karakter visual berbeda</strong> (bukan sekadar ganti warna). Siap dipasang via <em>Journal Style Sheet (.css)</em> tanpa akses cPanel. Gratis digunakan dengan mempertahankan kredit <strong>ATLM-EDU.ID</strong> di footer.</p>
     </div>
 
     <div class="grid" id="themeGrid"></div>
 
     <div class="cta-box">
       <div>
-        <strong style="font-size:16px;color:#023A15;">Butuh Pemasangan Langsung, Custom Logo, atau Hapus Kredit Footer?</strong>
-        <div style="font-size:13.5px;color:#444;margin-top:4px;">Kami melayani jasa redesign OJS 3.3/3.4 lengkap (header, blok SINTA/Garuda/DOAJ, metadata Google Scholar, &amp; responsif HP).</div>
+        <strong style="font-size:16px; display:block; margin-bottom:4px;">Butuh Tampilan OJS Custom Full Seperti JoIMedLabS (Tanpa Kredit Footer)?</strong>
+        <span style="font-size:13.5px; color:#475569;">Kami melayani jasa redesign total OJS 3.3 / 3.4, pembuatan hero statistik, strip indeksasi SINTA/DOAJ, blok template DOCX, dan optimasi Google Scholar.</span>
       </div>
-      <a href="https://www.atlm-edu.id/p/kontak.html" class="btn primary">Konsultasi / Order Jasa</a>
+      <a href="https://www.atlm-edu.id/p/kontak.html" class="btn primary">Hubungi ATLM-EDU.ID</a>
     </div>
   </div>
 
   <script>
-    var THEMES = [
-      { slug: '01-mdpi-minimalist', color: '#023A15', title: '01. MDPI Open-Access Minimalist', desc: 'Bersih, full-width, fokus keterbacaan artikel, badge DOI & metrik SINTA.' },
-      { slug: '02-nature-editorial', color: '#991b1b', title: '02. Nature / Lancet Classic Editorial', desc: 'Tipografi serif klasik berwibawa dengan header gelap & aksen merah marun.' },
-      { slug: '03-clinical-emerald', color: '#023A15', title: '03. Clinical Emerald (TLM & Medis)', desc: 'Nuansa hijau klinis khas laboratorium medik dengan kartu artikel rapi.' },
-      { slug: '04-sciencedirect-navy', color: '#0f2942', title: '04. ScienceDirect Academic Navy', desc: 'Biru tua formal ala jurnal internasional dengan aksen oranye akademis.' },
-      { slug: '05-poltekkes-tosca', color: '#00695c', title: '05. Poltekkes / Kemenkes Tosca', desc: 'Warna tosca institusi kesehatan Indonesia yang segar dan profesional.' },
-      { slug: '06-clean-slate-compact', color: '#1e40af', title: '06. Clean Slate Compact (SINTA Focus)', desc: 'Tata letak padat menonjolkan menu Etika Publikasi, Review, & Indeksasi.' },
-      { slug: '07-single-column-reader', color: '#15803d', title: '07. Single-Column Focus Reader', desc: 'Fokus kenyamanan membaca satu kolom tanpa gangguan sidebar samping.' },
-      { slug: '08-dark-header-modern', color: '#18181b', title: '08. Modern Dark-Header Journal', desc: 'Kontras tinggi dengan kartu modern beraksen hijau cerah.' },
-      { slug: '09-conference-prosiding', color: '#312e81', title: '09. Prosiding & Seminar Kesehatan', desc: 'Cocok untuk jurnal prosiding seminar nasional dan konferensi ilmiah.' },
-      { slug: '10-multi-journal-portal', color: '#7c2d12', title: '10. Multi-Journal Institutional Portal', desc: 'Identitas tegas untuk portal jurnal institusi dengan banyak terbitan.' }
+    var themes = [
+      {
+        num: "Karakter 01 · Hero + Stats",
+        slug: "01-modern-clinical-hero",
+        name: "Modern Clinical Hero (JoIMedLabS Style)",
+        color: "linear-gradient(90deg, #0c2340, #10b981)",
+        desc: "Hero navy-emerald dengan 2x2 statistik jurnal, kartu Call for Papers melayang, strip indeksasi SINTA/DOAJ, kartu artikel dengan pill metrik & footer multi-kolom."
+      },
+      {
+        num: "Karakter 02 · Editorial Klasik",
+        slug: "02-editorial-prestige",
+        name: "Editorial Prestige (Lancet / Nature)",
+        color: "linear-gradient(90deg, #881337, #f5efe6)",
+        desc: "Masthead putih rata tengah, tipografi Georgia serif klasik, hero hangat, daftar artikel bergaya jurnal editorial internasional, dan sidebar sticky."
+      },
+      {
+        num: "Karakter 03 · Left Sidebar + Grid",
+        slug: "03-clinical-emerald-split",
+        name: "Clinical Emerald Split (TLM & Medis)",
+        color: "linear-gradient(90deg, #047857, #34d399)",
+        desc: "Sidebar di kiri + daftar artikel berbentuk grid 2 kolom beraksen hijau medis. Ideal untuk jurnal TLM, keperawatan, dan kesehatan."
+      },
+      {
+        num: "Karakter 04 · Padat Data",
+        slug: "04-sciencedirect-compact",
+        name: "ScienceDirect Compact Pro",
+        color: "linear-gradient(90deg, #0f172a, #0284c7)",
+        desc: "Banner ringkas dengan 4 statistik sejajar, baris artikel padat informasi dengan tombol PDF/Abstract rata kanan, dan sidebar sticky."
+      },
+      {
+        num: "Karakter 05 · Fokus Baca 1 Kolom",
+        slug: "05-minimalist-focus-reader",
+        name: "Scandinavian Focus Reader (1-Column)",
+        color: "linear-gradient(90deg, #15803d, #86efac)",
+        desc: "Tata letak 1 kolom penuh (880px) bebas distraksi saat membaca artikel; widget Fast-Track, Template, dan Statistik tersusun rapi di bawah."
+      }
     ];
 
-    var grid = document.getElementById('themeGrid');
-    THEMES.forEach(function(t, idx) {
-      var card = document.createElement('div');
-      card.className = 'card';
+    var grid = document.getElementById("themeGrid");
+    themes.forEach(function (t) {
+      var card = document.createElement("div");
+      card.className = "card";
       card.innerHTML =
         '<div>' +
-          '<div class="swatch-bar" style="background:' + t.color + ';"></div>' +
-          '<div class="card-num">Tema #' + (idx + 1) + ' &middot; OJS 3.x CSS</div>' +
-          '<h2>' + t.title + '</h2>' +
+          '<div class="swatch-bar" style="background:' + t.color + '"></div>' +
+          '<div class="card-num">' + t.num + '</div>' +
+          '<h2>' + t.name + '</h2>' +
           '<p>' + t.desc + '</p>' +
         '</div>' +
         '<div class="card-actions">' +
           '<a href="demo.html?theme=' + t.slug + '" class="btn primary" target="_blank" rel="noopener">Live Demo</a>' +
-          '<a href="css/' + t.slug + '.css" download class="btn">Download CSS</a>' +
+          '<a href="css/' + t.slug + '.css" class="btn" download>Download CSS</a>' +
         '</div>';
       grid.appendChild(card);
     });

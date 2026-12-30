@@ -1,0 +1,449 @@
+/* ==========================================================================
+ * 01. Modern Clinical Hero (JoIMedLabS Style) — OJS 3.x SINTA-Ready Theme
+ * Free Edition by ATLM-EDU.ID (https://www.atlm-edu.id/)
+ * ========================================================================== */
+:root {
+  --ojs-bg: #f1f5f9;
+  --ojs-surface: #ffffff;
+  --ojs-navy: #0c2340;
+  --ojs-navy-2: #12335b;
+  --ojs-accent: #10b981;
+  --ojs-accent-dark: #059669;
+  --ojs-accent-soft: #ecfdf5;
+  --ojs-text: #0f172a;
+  --ojs-muted: #64748b;
+  --ojs-border: #e2e8f0;
+  --ojs-radius: 14px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--ojs-bg);
+  color: var(--ojs-text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+a { color: var(--ojs-navy); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Top Utility Bar */
+.ojs-utility-bar {
+  background: #08182d;
+  color: #cbd5e1;
+  font-size: 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.ojs-utility-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 7px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.ojs-utility-badges { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.ojs-utility-actions { display: flex; gap: 10px; align-items: center; }
+.ojs-pill-cta {
+  background: #f59e0b;
+  color: #0f172a !important;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11.5px;
+}
+
+/* Header & Nav */
+.pkp_structure_head {
+  background: var(--ojs-navy);
+  color: #ffffff;
+}
+.pkp_head_wrapper {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.pkp_site_name .is_text {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  display: inline-block;
+  max-width: 340px;
+  line-height: 1.25;
+}
+.pkp_navigation_primary {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.pkp_navigation_primary a {
+  color: #e2e8f0;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  display: block;
+}
+.pkp_navigation_primary a:hover,
+.pkp_navigation_primary .active a {
+  background: rgba(255,255,255,0.12);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Hero Banner + 2x2 Stats */
+.ojs-hero {
+  background: linear-gradient(135deg, #0c2340 0%, #10325a 65%, #0e444a 100%);
+  color: #ffffff;
+  padding: 34px 20px 64px;
+}
+.ojs-hero-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+}
+.ojs-hero-badge {
+  display: inline-block;
+  background: rgba(245, 158, 11, 0.18);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.ojs-hero h1 {
+  margin: 0 0 12px;
+  font-size: 28px;
+  line-height: 1.22;
+  color: #ffffff;
+}
+.ojs-hero p {
+  margin: 0 0 18px;
+  font-size: 13.5px;
+  color: #cbd5e1;
+  line-height: 1.65;
+}
+.ojs-hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.ojs-btn-hero {
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13px;
+  display: inline-block;
+}
+.ojs-btn-hero.primary { background: var(--ojs-accent); color: #052e16; }
+.ojs-btn-hero.secondary { background: rgba(255,255,255,0.12); color: #ffffff; border: 1px solid rgba(255,255,255,0.25); }
+
+.ojs-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.ojs-stat-card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+.ojs-stat-val { font-size: 24px; font-weight: 800; color: #ffffff; line-height: 1.1; }
+.ojs-stat-lbl { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; margin-top: 6px; font-weight: 700; }
+
+/* Floating Call for Papers */
+.ojs-cfp-wrap {
+  max-width: 1220px;
+  margin: -34px auto 22px;
+  padding: 0 20px;
+}
+.ojs-cfp-card {
+  background: var(--ojs-surface);
+  border: 1px solid var(--ojs-border);
+  border-radius: var(--ojs-radius);
+  padding: 18px 24px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.ojs-cfp-pill {
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+.ojs-cfp-card h2 { margin: 0 0 4px; font-size: 16px; color: var(--ojs-text); }
+.ojs-cfp-card p { margin: 0; font-size: 13px; color: var(--ojs-muted); }
+
+/* Indexing Bar */
+.ojs-indexing-wrap {
+  max-width: 1220px;
+  margin: 0 auto 24px;
+  padding: 0 20px;
+}
+.ojs-indexing-title {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--ojs-muted);
+  margin-bottom: 10px;
+}
+.ojs-indexing-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+}
+.ojs-index-chip {
+  background: var(--ojs-surface);
+  border: 1px solid var(--ojs-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ojs-navy);
+  box-shadow: 0 2px 6px rgba(15,23,42,0.03);
+}
+.ojs-index-chip span { display: block; font-size: 10.5px; font-weight: 500; color: var(--ojs-muted); }
+
+/* Main Grid */
+.pkp_structure_content {
+  max-width: 1220px;
+  margin: 0 auto 36px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 24px;
+  align-items: start;
+}
+.pkp_structure_main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.ojs-panel-card {
+  background: var(--ojs-surface);
+  border: 1px solid var(--ojs-border);
+  border-radius: var(--ojs-radius);
+  padding: 22px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+.ojs-issue-top {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  padding-bottom: 18px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--ojs-border);
+}
+.ojs-issue-cover {
+  width: 84px;
+  height: 112px;
+  border-radius: 10px;
+  background: linear-gradient(155deg, #0c2340, #059669);
+  color: #ffffff;
+  padding: 10px;
+  font-size: 10px;
+  font-weight: 800;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-shrink: 0;
+  box-shadow: 0 6px 14px rgba(12, 35, 64, 0.25);
+}
+.ojs-section-label {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--ojs-navy);
+  margin: 0 0 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Article Cards */
+.obj_issue_toc { display: flex; flex-direction: column; gap: 14px; }
+.obj_article_summary {
+  background: #ffffff;
+  border: 1px solid var(--ojs-border);
+  border-radius: 12px;
+  padding: 18px;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.obj_article_summary:hover {
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+  transform: translateY(-1px);
+}
+.obj_article_summary .title { margin: 0 0 6px; font-size: 15.5px; line-height: 1.38; font-weight: 700; }
+.obj_article_summary .title a { color: var(--ojs-text); }
+.obj_article_summary .meta { font-size: 12.5px; color: var(--ojs-muted); margin-bottom: 8px; }
+.ojs-snippet { font-size: 13px; color: #475569; margin: 0 0 12px; }
+.ojs-metrics-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.ojs-pill {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+.ojs-pill.doi { background: #eff6ff; color: #1d4ed8; border-color: #dbeafe; }
+.ojs-pill.cite { background: #fdf2f8; color: #be185d; border-color: #fce7f3; }
+.galleys_links { display: flex; flex-wrap: wrap; gap: 8px; }
+.obj_galley_link {
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 8px;
+  border: 1px solid var(--ojs-border);
+  background: #ffffff;
+  color: var(--ojs-navy);
+  cursor: pointer;
+}
+.obj_galley_link.primary {
+  background: var(--ojs-navy);
+  border-color: var(--ojs-navy);
+  color: #ffffff;
+}
+
+/* Sidebar */
+.pkp_structure_sidebar { display: flex; flex-direction: column; gap: 16px; }
+.pkp_block {
+  background: var(--ojs-surface);
+  border: 1px solid var(--ojs-border);
+  border-radius: var(--ojs-radius);
+  padding: 18px;
+  box-shadow: 0 4px 16px rgba(15,23,42,0.035);
+}
+.pkp_block.ojs-fasttrack {
+  background: linear-gradient(145deg, #0c2340, #163b68);
+  color: #ffffff;
+  border: 0;
+}
+.pkp_block.ojs-fasttrack .title { color: #ffffff; border-bottom-color: rgba(255,255,255,0.15); }
+.pkp_block.ojs-fasttrack p { font-size: 12.5px; color: #cbd5e1; margin: 0 0 12px; }
+.pkp_block .title {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--ojs-text);
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--ojs-border);
+}
+.ojs-fasttrack-btn {
+  display: inline-block;
+  background: var(--ojs-accent);
+  color: #052e16 !important;
+  font-weight: 800;
+  font-size: 12px;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+.ojs-tool-list { display: flex; flex-direction: column; gap: 8px; }
+.ojs-tool-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 11px;
+  border: 1px solid var(--ojs-border);
+  border-radius: 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ojs-text);
+  background: #f8fafc;
+}
+.ojs-tool-tag {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+.ojs-visitor-digits {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  background: #0c2340;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.ojs-visitor-digits span {
+  background: rgba(255,255,255,0.12);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 15px;
+  width: 26px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+}
+
+/* Multi-column Dark Footer */
+.pkp_structure_footer_wrapper {
+  background: #08182d;
+  color: #cbd5e1;
+  padding: 40px 20px 24px;
+}
+.ojs-footer-grid {
+  max-width: 1220px;
+  margin: 0 auto 24px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 24px;
+}
+.ojs-footer-grid h4 { color: #ffffff; font-size: 13.5px; margin: 0 0 10px; }
+.ojs-footer-grid p, .ojs-footer-grid li { font-size: 12.5px; color: #94a3b8; line-height: 1.6; }
+.ojs-footer-grid ul { list-style: none; margin: 0; padding: 0; }
+.ojs-footer-grid a { color: #cbd5e1; }
+.ojs-footer-bottom {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+.ojs-footer-bottom a { color: #6ee7b7; font-weight: 700; }
+
+@media (max-width: 960px) {
+  .ojs-hero-inner, .pkp_structure_content, .ojs-footer-grid { grid-template-columns: 1fr; }
+}

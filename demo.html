@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Live Demo Tema OJS 3 — ATLM-EDU.ID</title>
-  <link id="ojsThemeCss" rel="stylesheet" href="css/01-mdpi-minimalist.css" />
+  <title>Live Demo 5 Tema OJS 3 Karakter Berbeda — ATLM-EDU.ID</title>
+  <link id="ojsThemeCss" rel="stylesheet" href="css/01-modern-clinical-hero.css" />
   <style>
-    /* Preview Switcher Toolbar (Non-OJS wrapper for demo) */
     .atlm-demo-bar {
-      background: #111827;
-      color: #f9fafb;
+      background: #0f172a;
+      color: #f8fafc;
       padding: 10px 18px;
       display: flex;
       flex-wrap: wrap;
@@ -21,7 +20,7 @@
       position: sticky;
       top: 0;
       z-index: 9999;
-      border-bottom: 2px solid #2ecc71;
+      border-bottom: 2px solid #10b981;
     }
     .atlm-demo-left, .atlm-demo-right {
       display: flex;
@@ -32,9 +31,9 @@
     .atlm-demo-select {
       height: 36px;
       padding: 0 14px;
-      background: #1f2937;
+      background: #1e293b;
       color: #ffffff;
-      border: 1px solid #374151;
+      border: 1px solid #334155;
       border-radius: 999px;
       font-size: 13px;
       font-weight: 600;
@@ -46,261 +45,351 @@
       font-size: 12.5px;
       font-weight: 700;
       text-decoration: none !important;
-      border: 1px solid #4b5563;
+      border: 1px solid #475569;
       border-radius: 999px;
       color: #ffffff;
-      background: #1f2937;
+      background: #1e293b;
       cursor: pointer;
       transition: all 0.2s ease;
     }
-    .atlm-demo-btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.94;
-    }
-    .atlm-demo-btn.primary {
-      background: #2ecc71;
-      border-color: #2ecc71;
-      color: #052e16;
-    }
-    .atlm-demo-btn.order {
-      background: #023A15;
-      border-color: #2ecc71;
-      color: #ffffff;
-    }
+    .atlm-demo-btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .atlm-demo-btn.primary { background: #10b981; border-color: #10b981; color: #052e16; }
+    .atlm-demo-btn.order { background: #023A15; border-color: #10b981; color: #ffffff; }
     .ojs-abstract-box, .ojs-cite-box {
       display: none;
       margin-top: 12px;
-      padding: 14px 16px;
-      background: var(--ojs-bg);
+      padding: 12px 14px;
+      background: #f8fafc;
       border: 1px solid var(--ojs-border);
       border-left: 3px solid var(--ojs-accent);
-      border-radius: var(--ojs-radius);
-      font-size: 0.85rem;
+      border-radius: 10px;
+      font-size: 12.5px;
       line-height: 1.55;
+      color: var(--ojs-text);
     }
-    .ojs-abstract-box.is-open, .ojs-cite-box.is-open {
-      display: block;
-    }
+    .ojs-abstract-box.is-open, .ojs-cite-box.is-open { display: block; }
   </style>
 </head>
 <body>
-  <!-- Demo Switcher Bar -->
   <div class="atlm-demo-bar">
     <div class="atlm-demo-left">
-      <a href="index.html" class="atlm-demo-btn">&larr; Semua 10 Tema</a>
+      <a href="index.html" class="atlm-demo-btn">&larr; Semua 5 Tema</a>
       <select id="themeSelector" class="atlm-demo-select" onchange="switchOjsTheme(this.value)">
-        <option value="01-mdpi-minimalist">01. MDPI Open-Access Minimalist</option>
-        <option value="02-nature-editorial">02. Nature / Lancet Classic Editorial</option>
-        <option value="03-clinical-emerald">03. Clinical Emerald (TLM &amp; Medis)</option>
-        <option value="04-sciencedirect-navy">04. ScienceDirect Academic Navy</option>
-        <option value="05-poltekkes-tosca">05. Poltekkes / Kemenkes Tosca</option>
-        <option value="06-clean-slate-compact">06. Clean Slate Compact (SINTA Focus)</option>
-        <option value="07-single-column-reader">07. Single-Column Focus Reader</option>
-        <option value="08-dark-header-modern">08. Modern Dark-Header Journal</option>
-        <option value="09-conference-prosiding">09. Prosiding &amp; Seminar Kesehatan</option>
-        <option value="10-multi-journal-portal">10. Multi-Journal Institutional Portal</option>
+        <option value="01-modern-clinical-hero">01. Modern Clinical Hero (JoIMedLabS Style)</option>
+        <option value="02-editorial-prestige">02. Editorial Prestige (Lancet / Nature)</option>
+        <option value="03-clinical-emerald-split">03. Clinical Emerald Split (Left Sidebar + Grid)</option>
+        <option value="04-sciencedirect-compact">04. ScienceDirect Compact Pro</option>
+        <option value="05-minimalist-focus-reader">05. Scandinavian Focus Reader (1-Column)</option>
       </select>
     </div>
     <div class="atlm-demo-right">
-      <a id="downloadCssBtn" href="css/01-mdpi-minimalist.css" download class="atlm-demo-btn primary">Download CSS Gratis</a>
-      <a href="https://www.atlm-edu.id/p/kontak.html" target="_blank" rel="noopener" class="atlm-demo-btn order">Pesan Jasa Redesign / Pro</a>
+      <a id="downloadCssBtn" href="css/01-modern-clinical-hero.css" download class="atlm-demo-btn primary">Download CSS Gratis</a>
+      <a href="https://www.atlm-edu.id/p/kontak.html" target="_blank" rel="noopener" class="atlm-demo-btn order">Pesan Jasa Custom OJS</a>
     </div>
   </div>
 
-  <!-- Simulated OJS 3 Structure -->
-  <div class="pkp_structure_page">
-    <header class="pkp_structure_head" role="banner">
-      <div class="pkp_head_wrapper">
-        <div class="pkp_site_name_wrapper">
-          <div class="pkp_site_name">
-            <a href="#top" class="is_text">Jurnal Teknologi Laboratorium Medik Indonesia (JTLMI)</a>
-          </div>
-          <div class="ojs-issn-bar">
-            <span>p-ISSN: 2541-1234</span>
-            <span>e-ISSN: 2541-5678</span>
-            <span>OAI-PMH 2.0 Ready</span>
-          </div>
-        </div>
-
-        <nav class="pkp_navigation_primary_wrapper" aria-label="Navigasi Jurnal">
-          <ul class="pkp_navigation_primary">
-            <li class="active"><a href="#current">Current Issue</a></li>
-            <li><a href="#archives">Archives</a></li>
-            <li><a href="#editorial">Editorial Team</a></li>
-            <li><a href="#focus">Focus &amp; Scope</a></li>
-            <li><a href="#guidelines">Author Guidelines</a></li>
-            <li><a href="#ethics">Publication Ethics</a></li>
-            <li><a href="#plagiarism">Plagiarism Policy</a></li>
-            <li><a href="#about">About</a></li>
-          </ul>
-        </nav>
+  <!-- Top Utility Bar -->
+  <div class="ojs-utility-bar">
+    <div class="ojs-utility-inner">
+      <div class="ojs-utility-badges">
+        <span>E-ISSN: 2974-2584</span>
+        <span>P-ISSN: 2975-4918</span>
+        <span>Open Access (CC BY-SA 4.0)</span>
       </div>
-    </header>
+      <div class="ojs-utility-actions">
+        <a href="#login" style="color:inherit;">Login</a>
+        <a href="#register" style="color:inherit;">Register</a>
+        <a href="#submit" class="ojs-pill-cta">Submit Manuscript</a>
+      </div>
+    </div>
+  </div>
 
-    <div class="pkp_structure_content">
-      <main class="pkp_structure_main" role="main" id="current">
-        <div class="ojs-issue-header">
-          <div class="ojs-issue-kicker">Current Issue &middot; Open Access &middot; Peer-Reviewed</div>
-          <h1>Vol. 8 No. 2 (2026): Edisi Diagnostik Molekuler &amp; Hematologi Klinik</h1>
-          <div style="font-size: 0.86rem; color: var(--ojs-muted);">
-            Diterbitkan: Desember 2026 &middot; Lisensi: CC BY-SA 4.0 &middot; Prefix DOI: 10.31227/jtlmi
+  <!-- Main Header -->
+  <header class="pkp_structure_head" role="banner">
+    <div class="pkp_head_wrapper">
+      <div class="pkp_site_name">
+        <a href="#top" class="is_text">Journal of Indonesian Medical Laboratory and Science (JoIMedLabS)</a>
+      </div>
+      <nav aria-label="Navigasi Jurnal">
+        <ul class="pkp_navigation_primary">
+          <li class="active"><a href="#current">Current</a></li>
+          <li><a href="#archives">Archives</a></li>
+          <li><a href="#policies">Policies</a></li>
+          <li><a href="#submissions">Submissions</a></li>
+          <li><a href="#people">Editorial</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner + Stats -->
+  <section class="ojs-hero">
+    <div class="ojs-hero-inner">
+      <div>
+        <span class="ojs-hero-badge">JOIMEDLABS &middot; SINTA READY</span>
+        <h1>Journal of Indonesian Medical Laboratory and Science</h1>
+        <p>Open-access peer-reviewed journal focusing on Medical Laboratory Technology (TLM): hematology, clinical chemistry, immunoserology, microbiology, molecular diagnostics, and clinical toxicology.</p>
+        <div class="ojs-hero-actions">
+          <a href="#submit" class="ojs-btn-hero primary">Submit Your Paper</a>
+          <a href="#current" class="ojs-btn-hero secondary">Explore Latest Issue</a>
+        </div>
+      </div>
+      <div class="ojs-stats-grid">
+        <div class="ojs-stat-card">
+          <div class="ojs-stat-val">96</div>
+          <div class="ojs-stat-lbl">Published Articles</div>
+        </div>
+        <div class="ojs-stat-card">
+          <div class="ojs-stat-val">13</div>
+          <div class="ojs-stat-lbl">Published Issues</div>
+        </div>
+        <div class="ojs-stat-card">
+          <div class="ojs-stat-val">290</div>
+          <div class="ojs-stat-lbl">Global Authors</div>
+        </div>
+        <div class="ojs-stat-card">
+          <div class="ojs-stat-val">100%</div>
+          <div class="ojs-stat-lbl">Open Access</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Call for Papers -->
+  <div class="ojs-cfp-wrap">
+    <div class="ojs-cfp-card">
+      <div>
+        <span class="ojs-cfp-pill">CALL FOR PAPERS</span>
+        <h2>Submit Your Original Research Manuscript (Vol. 8 No. 1, 2027)</h2>
+        <p>Double-blind peer review &middot; Crossref DOI &middot; Fast editorial screening within 7 working days.</p>
+      </div>
+      <a href="#submit" class="obj_galley_link primary">Read Guidelines &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Indexing Strip -->
+  <section class="ojs-indexing-wrap" aria-label="Indexing">
+    <div class="ojs-indexing-title">Abstracting, Indexing &amp; Partner Repositories</div>
+    <div class="ojs-indexing-row">
+      <div class="ojs-index-chip">SINTA 2<span>Kemendikbudristek</span></div>
+      <div class="ojs-index-chip">Crossref<span>DOI Member</span></div>
+      <div class="ojs-index-chip">Google Scholar<span>Citation &amp; Metrics</span></div>
+      <div class="ojs-index-chip">Garuda<span>Garba Rujukan</span></div>
+      <div class="ojs-index-chip">DOAJ<span>Open Access</span></div>
+      <div class="ojs-index-chip">Dimensions<span>Research Index</span></div>
+    </div>
+  </section>
+
+  <!-- Main Content + Sidebar -->
+  <div class="pkp_structure_content">
+    <main class="pkp_structure_main" id="current">
+      <div class="ojs-panel-card">
+        <div class="ojs-issue-top">
+          <div class="ojs-issue-cover">
+            <span>JoIMedLabS</span>
+            <span>Vol. 7 No. 2<br />Oct 2026</span>
+          </div>
+          <div>
+            <div style="font-size:12px; font-weight:800; color:var(--ojs-accent); text-transform:uppercase;">Current Issue</div>
+            <h2 style="margin:2px 0 4px; font-size:19px;">Vol. 7 No. 2 (2026): October 2026</h2>
+            <div style="font-size:12.5px; color:var(--ojs-muted);">Published: October 30, 2026 &middot; Open Access &middot; 100% Peer-Reviewed</div>
           </div>
         </div>
 
-        <!-- SINTA Accreditation Metrics Strip -->
-        <div class="sinta-metrics-strip">
-          <div class="sinta-metric-box">
-            <div class="sinta-metric-label">Akreditasi</div>
-            <div class="sinta-metric-val">SINTA 2</div>
-          </div>
-          <div class="sinta-metric-box">
-            <div class="sinta-metric-label">Acceptance Rate</div>
-            <div class="sinta-metric-val">24%</div>
-          </div>
-          <div class="sinta-metric-box">
-            <div class="sinta-metric-label">Waktu Review</div>
-            <div class="sinta-metric-val">4 Minggu</div>
-          </div>
-          <div class="sinta-metric-box">
-            <div class="sinta-metric-label">Terbitan</div>
-            <div class="sinta-metric-val">3x / Tahun</div>
-          </div>
+        <div class="ojs-section-label">
+          <span>Artikel Penelitian (Original Research)</span>
+          <span>4 Articles</span>
         </div>
 
         <div class="obj_issue_toc">
           <article class="obj_article_summary">
-            <h3 class="title"><a href="#art1" onclick="toggleBox('abs1', event)">Evaluasi Akurasi Algoritma Blood Smear Review (BSR) ISLH pada Hematology Analyzer 5-Part Differential</a></h3>
-            <div class="meta">Sodikin Kurniawan, Imaduddin Badrawi &middot; Halaman 101–112 &middot; Dilihat 1.240x | PDF 418x</div>
-            <div class="doi-line">DOI: <a href="#doi1">https://doi.org/10.31227/jtlmi.v8i2.101</a></div>
+            <h3 class="title"><a href="#art1" onclick="toggleBox('abs1', event)">Effectiveness of a modified double-trap mosquito device with rice straw infusion attractant in increasing ovitrap and gravidtrap indices</a></h3>
+            <div class="meta">Aisya Latisa, Roso Nurimansyah, Sri Nursoni, Nico Nurnadio</div>
+            <p class="ojs-snippet">The modified double-trap mosquito device combines ovitrap and gravidtrap functions in a single container to trap gravid mosquitoes and eggs simultaneously.</p>
+            <div class="ojs-metrics-pills">
+              <span class="ojs-pill doi">10.31227/jtlmi.v7i2.314</span>
+              <span class="ojs-pill">Views: 452</span>
+              <span class="ojs-pill cite">Scholar Citations: 8</span>
+              <span class="ojs-pill">pp. 25–36</span>
+            </div>
             <div class="galleys_links">
-              <button type="button" class="obj_galley_link primary" onclick="alert('Demo: Unduh Galley PDF Artikel #1')">PDF (1.2 MB)</button>
+              <button type="button" class="obj_galley_link primary" onclick="alert('Demo: Download PDF Artikel #1')">PDF (1.2 MB)</button>
               <button type="button" class="obj_galley_link" onclick="toggleBox('abs1')">Abstract</button>
-              <button type="button" class="obj_galley_link" onclick="toggleBox('cite1')">Cite (APA / Vancouver)</button>
+              <button type="button" class="obj_galley_link" onclick="toggleBox('cite1')">Cite</button>
             </div>
-            <div id="abs1" class="ojs-abstract-box">
-              <strong>Abstrak:</strong> Penelitian ini mengevaluasi sensitivitas dan spesifisitas kriteria <em>International Consensus Group for Hematology Review</em> (ISLH) dalam mendeteksi kelainan morfologi darah tepi pada 450 sampel klinik rutin. Hasil menunjukkan penurunan beban pembuatan apus darah tepi sebesar 38% tanpa melewatkan temuan kritis sel blas.
-            </div>
-            <div id="cite1" class="ojs-cite-box">
-              <strong>APA:</strong> Kurniawan, S., &amp; Badrawi, I. (2026). Evaluasi Akurasi Algoritma Blood Smear Review (BSR) ISLH pada Hematology Analyzer 5-Part Differential. <em>Jurnal Teknologi Laboratorium Medik Indonesia</em>, 8(2), 101–112.
-            </div>
+            <div id="abs1" class="ojs-abstract-box"><strong>Abstrak:</strong> Kombinasi ovitrap dan gravidtrap dengan atraktan rendaman jerami padi meningkatkan indeks penangkapan vektor Aedes aegypti secara signifikan (p &lt; 0.05).</div>
+            <div id="cite1" class="ojs-cite-box"><strong>APA:</strong> Latisa, A., Nurimansyah, R., Nursoni, S., &amp; Nurnadio, N. (2026). Effectiveness of a modified double-trap mosquito device. <em>JoIMedLabS</em>, 7(2), 25–36.</div>
           </article>
 
           <article class="obj_article_summary">
-            <h3 class="title"><a href="#art2" onclick="toggleBox('abs2', event)">Validasi Metode Amplifikasi Isotermal (LAMP) untuk Deteksi Cepat Mycobacterium tuberculosis pada Sampel Sputum</a></h3>
-            <div class="meta">Sundari, Putut K., Arfita K. &middot; Halaman 113–124 &middot; Dilihat 980x | PDF 312x</div>
-            <div class="doi-line">DOI: <a href="#doi2">https://doi.org/10.31227/jtlmi.v8i2.102</a></div>
+            <h3 class="title"><a href="#art2" onclick="toggleBox('abs2', event)">Differences in platelet counts using venous blood and capillary blood for medical laboratory technology students</a></h3>
+            <div class="meta">Astrid Soryan, Paula Dwi Umlyah</div>
+            <p class="ojs-snippet">Background: Platelets play an essential role in hemostasis. Differences in sampling sites may affect automated hematology analyzer platelet counts.</p>
+            <div class="ojs-metrics-pills">
+              <span class="ojs-pill doi">10.31227/jtlmi.v7i2.298</span>
+              <span class="ojs-pill">Views: 318</span>
+              <span class="ojs-pill cite">Scholar Citations: 5</span>
+              <span class="ojs-pill">pp. 37–43</span>
+            </div>
             <div class="galleys_links">
-              <button type="button" class="obj_galley_link primary" onclick="alert('Demo: Unduh Galley PDF Artikel #2')">PDF (980 KB)</button>
+              <button type="button" class="obj_galley_link primary" onclick="alert('Demo: Download PDF Artikel #2')">PDF (980 KB)</button>
               <button type="button" class="obj_galley_link" onclick="toggleBox('abs2')">Abstract</button>
-              <button type="button" class="obj_galley_link" onclick="toggleBox('cite2')">Cite (APA / Vancouver)</button>
+              <button type="button" class="obj_galley_link" onclick="toggleBox('cite2')">Cite</button>
             </div>
-            <div id="abs2" class="ojs-abstract-box">
-              <strong>Abstrak:</strong> Metode molekuler berbasis amplifikasi isotermal dievaluasi dibandingkan standar kultur LJ dan TCM GeneXpert. Diperoleh sensitivitas 94,2% dan spesifisitas 98,1% dengan waktu pemeriksaan kurang dari 45 menit.
-            </div>
-            <div id="cite2" class="ojs-cite-box">
-              <strong>APA:</strong> Sundari, Putut, K., &amp; Arfita, K. (2026). Validasi Metode Amplifikasi Isotermal (LAMP) untuk Deteksi Cepat Mycobacterium tuberculosis. <em>JTLMI</em>, 8(2), 113–124.
-            </div>
+            <div id="abs2" class="ojs-abstract-box"><strong>Abstrak:</strong> Tidak terdapat perbedaan bermakna secara klinis pada hitung trombosit darah vena dibandingkan darah kapiler bila dilakukan sesuai prosedur standar flebotomi.</div>
+            <div id="cite2" class="ojs-cite-box"><strong>APA:</strong> Soryan, A., &amp; Umlyah, P. D. (2026). Differences in platelet counts using venous and capillary blood. <em>JoIMedLabS</em>, 7(2), 37–43.</div>
           </article>
 
           <article class="obj_article_summary">
-            <h3 class="title"><a href="#art3" onclick="toggleBox('abs3', event)">Penerapan Westgard Multi-Rule (1-2s, 1-3s, 2-2s, R-4s) dalam Pemantapan Mutu Internal Glukosa Darah</a></h3>
-            <div class="meta">Ajrina K.H., Nanang S., Dini Retno &middot; Halaman 125–135 &middot; Dilihat 1.510x | PDF 620x</div>
-            <div class="doi-line">DOI: <a href="#doi3">https://doi.org/10.31227/jtlmi.v8i2.103</a></div>
+            <h3 class="title"><a href="#art3" onclick="toggleBox('abs3', event)">Verification of total cholesterol testing method using an automated chemistry analyzer based on accuracy, precision, and linearity</a></h3>
+            <div class="meta">Nia Putri Sari, Yusuf Eko Nugroho, Ira Pangesti</div>
+            <p class="ojs-snippet">Verification of cholesterol analytical performance using Westgard QC rules and Six Sigma metrics in a primary public health center laboratory.</p>
+            <div class="ojs-metrics-pills">
+              <span class="ojs-pill doi">10.31227/jtlmi.v7i2.315</span>
+              <span class="ojs-pill">Views: 619</span>
+              <span class="ojs-pill cite">Scholar Citations: 11</span>
+              <span class="ojs-pill">pp. 79–86</span>
+            </div>
             <div class="galleys_links">
-              <button type="button" class="obj_galley_link primary" onclick="alert('Demo: Unduh Galley PDF Artikel #3')">PDF (1.1 MB)</button>
+              <button type="button" class="obj_galley_link primary" onclick="alert('Demo: Download PDF Artikel #3')">PDF (1.1 MB)</button>
               <button type="button" class="obj_galley_link" onclick="toggleBox('abs3')">Abstract</button>
-              <button type="button" class="obj_galley_link" onclick="toggleBox('cite3')">Cite (APA / Vancouver)</button>
+              <button type="button" class="obj_galley_link" onclick="toggleBox('cite3')">Cite</button>
             </div>
-            <div id="abs3" class="ojs-abstract-box">
-              <strong>Abstrak:</strong> Evaluasi harian grafik Levey-Jennings selama 6 bulan menunjukkan bahwa kombinasi aturan 1-3s, 2-2s, dan R-4s mampu menekan angka penolakan palsu sekaligus mendeteksi pergeseran kalibrasi reagen lebih dini.
-            </div>
-            <div id="cite3" class="ojs-cite-box">
-              <strong>APA:</strong> Ajrina, K.H., Nanang, S., &amp; Retno, D. (2026). Penerapan Westgard Multi-Rule dalam Pemantapan Mutu Internal Glukosa Darah. <em>JTLMI</em>, 8(2), 125–135.
-            </div>
+            <div id="abs3" class="ojs-abstract-box"><strong>Abstrak:</strong> Uji verifikasi metode CHOD-PAP menunjukkan nilai CV presisi 1.8% dan bias &lt; 2%, memenuhi kriteria Westgard untuk pemeriksaan rutin.</div>
+            <div id="cite3" class="ojs-cite-box"><strong>APA:</strong> Sari, N. P., Nugroho, Y. E., &amp; Pangesti, I. (2026). Verification of total cholesterol testing method. <em>JoIMedLabS</em>, 7(2), 79–86.</div>
           </article>
-        </div>
-      </main>
 
-      <aside class="pkp_structure_sidebar" role="complementary">
-        <div class="pkp_block block_make_submission">
-          <h2 class="title">Pengiriman Naskah</h2>
-          <a href="#submit" class="block_make_submission_link" onclick="alert('Demo: Menuju halaman Make a Submission OJS')">Make a Submission</a>
-        </div>
-
-        <div class="pkp_block" id="editorial">
-          <h2 class="title">Standar Akreditasi SINTA</h2>
-          <ul class="sinta-menu-list">
-            <li><a href="#editorial">Editorial Board &amp; Reviewers</a></li>
-            <li><a href="#focus">Focus and Scope</a></li>
-            <li><a href="#guidelines">Author Guidelines</a></li>
-            <li><a href="#ethics">Publication Ethics (COPE)</a></li>
-            <li><a href="#plagiarism">Plagiarism Screening (&lt;20%)</a></li>
-            <li><a href="#apc">Article Processing Charges (APC)</a></li>
-            <li><a href="#oai">Open Access &amp; Copyright Policy</a></li>
-          </ul>
-        </div>
-
-        <div class="pkp_block">
-          <h2 class="title">Diindeks Oleh</h2>
-          <div class="sinta-badges-grid">
-            <div class="sinta-badge-chip">SINTA 2</div>
-            <div class="sinta-badge-chip">GARUDA</div>
-            <div class="sinta-badge-chip">DOAJ</div>
-            <div class="sinta-badge-chip">CROSSREF DOI</div>
-            <div class="sinta-badge-chip">GOOGLE SCHOLAR</div>
-            <div class="sinta-badge-chip">DIMENSIONS</div>
-          </div>
-        </div>
-
-        <div class="pkp_block">
-          <h2 class="title">Author Tools</h2>
-          <ul class="sinta-menu-list">
-            <li><a href="#tpl">Download Template Artikel (.docx)</a></li>
-            <li><a href="#mendeley">Panduan Sitasi Mendeley / Zotero</a></li>
-            <li><a href="#stat">Statistik Pengunjung: 48.920</a></li>
-          </ul>
-        </div>
-      </aside>
-    </div>
-
-    <footer class="pkp_structure_footer_wrapper" role="contentinfo">
-      <div class="pkp_structure_footer">
-        <div>
-          <strong>Jurnal Teknologi Laboratorium Medik Indonesia</strong> &middot; Licensed under CC BY-SA 4.0
-        </div>
-        <div class="atlm-credit">
-          Free OJS 3 Theme by <a href="https://www.atlm-edu.id/" target="_blank" rel="noopener">ATLM-EDU.ID</a>
+          <article class="obj_article_summary">
+            <h3 class="title"><a href="#art4" onclick="toggleBox('abs4', event)">Comparison of diffcount results using Giemsa and Wright staining in immediate and delayed blood smear samples</a></h3>
+            <div class="meta">Intan Ayu Nurrohmah, Gilang Nugraha</div>
+            <p class="ojs-snippet">Differential leukocyte count is a vital hematological examination relying on optimal smear staining quality for accurate cell morphology identification.</p>
+            <div class="ojs-metrics-pills">
+              <span class="ojs-pill doi">10.31227/jtlmi.v7i2.373</span>
+              <span class="ojs-pill">Views: 398</span>
+              <span class="ojs-pill cite">Scholar Citations: 4</span>
+              <span class="ojs-pill">pp. 68–78</span>
+            </div>
+            <div class="galleys_links">
+              <button type="button" class="obj_galley_link primary" onclick="alert('Demo: Download PDF Artikel #4')">PDF (890 KB)</button>
+              <button type="button" class="obj_galley_link" onclick="toggleBox('abs4')">Abstract</button>
+              <button type="button" class="obj_galley_link" onclick="toggleBox('cite4')">Cite</button>
+            </div>
+            <div id="abs4" class="ojs-abstract-box"><strong>Abstrak:</strong> Pewarnaan Wright memberikan detail granula neutrofil lebih tajam pada sampel tunda, sedangkan Giemsa unggul pada kontras inti sel.</div>
+            <div id="cite4" class="ojs-cite-box"><strong>APA:</strong> Nurrohmah, I. A., &amp; Nugraha, G. (2026). Comparison of diffcount results using Giemsa and Wright staining. <em>JoIMedLabS</em>, 7(2), 68–78.</div>
+          </article>
         </div>
       </div>
-    </footer>
+
+      <div class="ojs-panel-card" id="about">
+        <div class="ojs-section-label"><span>About the Journal</span></div>
+        <p style="margin:0; font-size:13.5px; color:var(--ojs-muted);">
+          Journal of Indonesian Medical Laboratory and Science (JoIMedLabS) adalah jurnal ilmiah akses terbuka yang menerbitkan artikel penelitian orisinal di bidang Teknologi Laboratorium Medik (TLM), hematologi, kimia klinik, imunoserologi, mikrobiologi, dan diagnostik molekuler.
+        </p>
+      </div>
+    </main>
+
+    <aside class="pkp_structure_sidebar" role="complementary">
+      <div class="pkp_block ojs-fasttrack">
+        <h3 class="title">Fast-Track Review</h3>
+        <p>Submit your latest research manuscript today. Accepted papers receive immediate Crossref DOI assignment.</p>
+        <a href="#guidelines" class="ojs-fasttrack-btn">Author Guidelines</a>
+      </div>
+
+      <div class="pkp_block">
+        <h3 class="title">Supplementary Files</h3>
+        <div class="ojs-tool-list">
+          <a href="#tpl" class="ojs-tool-item"><span>Journal Template</span><span class="ojs-tool-tag">DOCX</span></a>
+          <a href="#title" class="ojs-tool-item"><span>Title Page Template</span><span class="ojs-tool-tag">DOCX</span></a>
+          <a href="#copy" class="ojs-tool-item"><span>Copyright Transfer</span><span class="ojs-tool-tag">PDF</span></a>
+          <a href="#cover" class="ojs-tool-item"><span>Cover Letter Template</span><span class="ojs-tool-tag">DOCX</span></a>
+        </div>
+      </div>
+
+      <div class="pkp_block">
+        <h3 class="title">Authoring &amp; Research Tools</h3>
+        <div class="ojs-tool-list">
+          <a href="#turnitin" class="ojs-tool-item"><span>Turnitin Plagiarism Check</span><span class="ojs-tool-tag">&le; 20%</span></a>
+          <a href="#mendeley" class="ojs-tool-item"><span>Mendeley Reference</span><span class="ojs-tool-tag">CSL</span></a>
+          <a href="#zotero" class="ojs-tool-item"><span>Zotero Citation</span><span class="ojs-tool-tag">Bib</span></a>
+          <a href="#grammarly" class="ojs-tool-item"><span>Grammarly Check</span><span class="ojs-tool-tag">EN</span></a>
+        </div>
+      </div>
+
+      <div class="pkp_block">
+        <h3 class="title">Visitor Statistics</h3>
+        <div class="ojs-visitor-digits">
+          <span>0</span><span>1</span><span>0</span><span>2</span><span>8</span><span>4</span>
+        </div>
+        <div style="font-size:12px; color:var(--ojs-muted); display:flex; justify-content:space-between;">
+          <span>Today: <strong>329</strong></span>
+          <span>Online: <strong style="color:#10b981;">14</strong></span>
+        </div>
+      </div>
+    </aside>
   </div>
 
+  <!-- Multi-Column Footer with ATLM-EDU Backlink -->
+  <footer class="pkp_structure_footer_wrapper" role="contentinfo">
+    <div class="ojs-footer-grid">
+      <div>
+        <h4>Journal of Indonesian Medical Laboratory and Science</h4>
+        <p>Published biannually in April and October. Indexed in SINTA, Garuda, Crossref, Google Scholar, and DOAJ.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#current">Current Issue</a></li>
+          <li><a href="#archives">All Archives</a></li>
+          <li><a href="#editorial">Editorial Team</a></li>
+          <li><a href="#reviewers">Peer Reviewers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>For Authors</h4>
+        <ul>
+          <li><a href="#guidelines">Author Guidelines</a></li>
+          <li><a href="#submit">Online Submissions</a></li>
+          <li><a href="#ethics">Publication Ethics</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact &amp; Publisher</h4>
+        <p>Redaksi Jurnal TLM Indonesia<br />Email: redaksi@jtlmi.or.id</p>
+      </div>
+    </div>
+    <div class="ojs-footer-bottom">
+      <span>&copy; 2026 JoIMedLabS &middot; Licensed under CC BY-SA 4.0</span>
+      <span>OJS 3 Theme by <a href="https://www.atlm-edu.id/" target="_blank" rel="noopener">ATLM-EDU.ID</a></span>
+    </div>
+  </footer>
+
   <script>
-    function switchOjsTheme(themeSlug) {
+    function switchOjsTheme(slug) {
       var link = document.getElementById('ojsThemeCss');
       var dl = document.getElementById('downloadCssBtn');
       var sel = document.getElementById('themeSelector');
-      if (link) link.href = 'css/' + themeSlug + '.css';
-      if (dl) dl.href = 'css/' + themeSlug + '.css';
-      if (sel && sel.value !== themeSlug) sel.value = themeSlug;
-      try {
-        var url = new URL(window.location.href);
-        url.searchParams.set('theme', themeSlug);
-        window.history.replaceState({}, '', url.toString());
-      } catch (e) {}
+      var file = 'css/' + slug + '.css';
+      link.setAttribute('href', file);
+      dl.setAttribute('href', file);
+      if (sel.value !== slug) sel.value = slug;
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', '?theme=' + encodeURIComponent(slug));
+      }
     }
-
     function toggleBox(id, ev) {
       if (ev) ev.preventDefault();
       var el = document.getElementById(id);
       if (el) el.classList.toggle('is-open');
     }
-
-    document.addEventListener('DOMContentLoaded', function() {
+    (function initThemeFromUrl() {
       var params = new URLSearchParams(window.location.search);
       var t = params.get('theme');
-      if (t) switchOjsTheme(t);
-    });
+      if (t) {
+        var opt = document.querySelector('#themeSelector option[value="' + t + '"]');
+        if (opt) switchOjsTheme(t);
+      }
+    })();
   </script>
 </body>
 </html>
