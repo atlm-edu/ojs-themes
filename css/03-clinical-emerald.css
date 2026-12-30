@@ -15,7 +15,7 @@
   --ojs-text: #1e293b;
   --ojs-muted: #64748b;
   --ojs-border: #e2e8f0;
-  --ojs-radius: 6px;
+  --ojs-radius: 14px;
   --ojs-footer-bg: #023A15;
   --ojs-footer-text: #ecfdf5;
 }
@@ -124,7 +124,8 @@ a:hover {
   background: var(--ojs-surface);
   border: 1px solid var(--ojs-border);
   border-radius: var(--ojs-radius);
-  padding: 24px;
+  padding: 26px;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.045);
 }
 
 .pkp_structure_main h1,
@@ -162,7 +163,13 @@ a:hover {
   border: 1px solid var(--ojs-border);
   border-left: 3px solid var(--ojs-accent);
   border-radius: var(--ojs-radius);
-  padding: 10px 12px;
+  padding: 12px 14px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.sinta-metric-box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.06);
 }
 
 .sinta-metric-label {
@@ -226,14 +233,15 @@ a:hover {
 
 .obj_galley_link {
   display: inline-block;
-  padding: 5px 12px;
+  padding: 6px 14px;
   font-size: 0.8rem;
   font-weight: 700;
   border: 1px solid var(--ojs-accent);
-  border-radius: var(--ojs-radius);
+  border-radius: 999px;
   color: var(--ojs-accent);
   background: transparent;
   cursor: pointer;
+  transition: all 0.2s ease;
 }
 
 .obj_galley_link:hover,
@@ -254,7 +262,8 @@ a:hover {
   background: var(--ojs-surface);
   border: 1px solid var(--ojs-border);
   border-radius: var(--ojs-radius);
-  padding: 16px;
+  padding: 18px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
 }
 
 .pkp_block .title {
@@ -271,11 +280,18 @@ a:hover {
 .block_make_submission a.block_make_submission_link {
   display: block;
   text-align: center;
-  padding: 10px 14px;
+  padding: 11px 16px;
   background: var(--ojs-accent);
   color: #ffffff;
   font-weight: 700;
-  border-radius: var(--ojs-radius);
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.block_make_submission a.block_make_submission_link:hover {
+  transform: translateY(-1px);
+  opacity: 0.94;
+  text-decoration: none;
 }
 
 .sinta-menu-list {
@@ -312,8 +328,8 @@ a:hover {
   font-size: 0.76rem;
   font-weight: 800;
   text-align: center;
-  padding: 6px 8px;
-  border-radius: var(--ojs-radius);
+  padding: 6px 10px;
+  border-radius: 999px;
 }
 
 /* Footer & ATLM-EDU Backlink */
