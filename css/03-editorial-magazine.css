@@ -142,3 +142,34 @@ a:hover { text-decoration: underline; }
   .ojs-hero-inner, .pkp_structure_content, .ojs-footer-grid { grid-template-columns: 1fr; }
   .pkp_structure_sidebar { position: static; }
 }
+/* === CSS-Only Interactive Enhancements (No JS Required in OJS 3) === */
+@keyframes ojsFadeUp {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.pkp_structure_main, .pkp_block {
+  animation: ojsFadeUp 0.35s ease both;
+}
+.obj_article_summary, .pkp_block, .sinta-metric-box {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.obj_article_summary:hover {
+  border-color: var(--ojs-accent);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+details.ojs-accordion {
+  margin-top: 10px;
+  border: 1px solid var(--ojs-border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: #f8fafc;
+}
+details.ojs-accordion summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 12.5px;
+  color: var(--ojs-accent);
+}
+details.ojs-accordion[open] summary {
+  margin-bottom: 6px;
+}
