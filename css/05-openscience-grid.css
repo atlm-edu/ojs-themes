@@ -135,3 +135,6 @@ details.ojs-accordion summary {
 details.ojs-accordion[open] summary {
   margin-bottom: 6px;
 }
+/* Sticky Footer (Mencegah footer mengambang di layar lebar) */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+.pkp_structure_footer_wrapper { margin-top: auto; }
